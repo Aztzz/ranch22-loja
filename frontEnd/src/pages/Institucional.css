@@ -1,40 +1,55 @@
 .pagina-institucional {
-  min-height: 60vh;
-  margin: clamp(145px, 11vw, 185px) auto 64px;
-  padding: 0 20px;
+  min-height: 68vh;
+  margin: clamp(120px, 10vw, 150px) auto 72px;
+  padding: 0 24px;
+  color: var(--texto-escuro);
 }
 
 .container-institucional {
-  max-width: 1000px;
+  max-width: 1100px;
   margin: 0 auto;
 }
 
+/* ================= CABEÇALHO HERO ================= */
 .cabecalho-institucional {
-  margin-bottom: 32px;
+  margin-bottom: 36px;
+  padding: 36px 28px;
   text-align: center;
+  background: linear-gradient(135deg, rgba(29, 15, 8, 0.04) 0%, rgba(209, 138, 50, 0.1) 100%);
+  border: 1px solid var(--bege);
+  border-radius: 12px;
 }
 
 .selo-institucional {
-  color: var(--marrom-medio);
-  font-size: 0.8rem;
+  display: inline-block;
+  padding: 5px 14px;
+  border-radius: 999px;
+  background: var(--marrom-escuro);
+  color: var(--dourado);
+  font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 2px;
+  text-transform: uppercase;
 }
 
 .cabecalho-institucional h1 {
-  margin: 12px 0;
+  margin: 14px 0 10px;
   color: var(--marrom-escuro);
   font-family: 'Rye', serif;
-  font-size: clamp(1.7rem, 4vw, 2.5rem);
+  font-size: clamp(1.8rem, 4vw, 2.7rem);
+  line-height: 1.15;
   overflow-wrap: anywhere;
 }
 
 .cabecalho-institucional p {
-  margin: 0;
-  color: #66564a;
-  font-size: 1.1rem;
+  max-width: 660px;
+  margin: 0 auto;
+  color: var(--marrom-medio);
+  font-size: 1.12rem;
+  line-height: 1.6;
 }
 
+/* ================= CARDS & BLOCOS ================= */
 .bloco-conteudo-historia,
 .card-pilar,
 .formulario-contato-card {
@@ -42,32 +57,62 @@
   padding: 28px;
   background: var(--branco);
   border: 1px solid var(--bege);
-  border-radius: 6px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(29, 15, 8, 0.06);
 }
 
 .bloco-conteudo-historia {
   margin-bottom: 24px;
 }
 
+.card-pilar {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.card-pilar:hover {
+  transform: translateY(-4px);
+  border-color: var(--dourado);
+  box-shadow: 0 12px 26px rgba(29, 15, 8, 0.1);
+}
+
+.icone-card-inst {
+  width: 46px;
+  height: 46px;
+  border-radius: 10px;
+  background: rgba(209, 138, 50, 0.15);
+  color: var(--marrom-medio);
+  display: grid;
+  place-items: center;
+  font-size: 1.3rem;
+  margin-bottom: 4px;
+}
+
 .pagina-institucional h2 {
   margin: 0 0 12px;
   color: var(--marrom-escuro);
   font-size: 1.35rem;
+  font-weight: 700;
 }
 
 .pagina-institucional h3 {
-  margin: 24px 0 8px;
-  font-size: 1.1rem;
+  margin: 20px 0 6px;
+  color: var(--marrom-escuro);
+  font-size: 1.08rem;
+  font-weight: 700;
 }
 
 .pagina-institucional p,
 .lista-institucional {
-  color: #66564a;
+  color: #5a4638;
   line-height: 1.7;
+  font-size: 1rem;
 }
 
 .pagina-institucional p {
-  margin: 0 0 16px;
+  margin: 0 0 14px;
 }
 
 .bloco-conteudo-historia p:last-child,
@@ -76,15 +121,21 @@
 }
 
 .bloco-conteudo-historia p + h2 {
-  margin-top: 28px;
+  margin-top: 26px;
 }
 
-.pagina-institucional a:not(.btn-institucional-acao) {
+.pagina-institucional a:not(.btn-institucional-acao):not(.btn-whatsapp-inst) {
   color: var(--marrom-medio);
+  font-weight: 700;
   text-underline-offset: 3px;
   overflow-wrap: anywhere;
 }
 
+.pagina-institucional a:not(.btn-institucional-acao):not(.btn-whatsapp-inst):hover {
+  color: var(--dourado);
+}
+
+/* ================= GRIDS ================= */
 .pilares-cards {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -92,55 +143,228 @@
   margin-bottom: 24px;
 }
 
+.pilares-cards-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.grid-2-colunas {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
 .grid-contato {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.15fr);
   gap: 24px;
   align-items: start;
 }
 
+/* ================= CANAIS DE CONTATO ================= */
+.canal-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 14px;
+  border-radius: 8px;
+  background: rgba(216, 195, 165, 0.16);
+  border: 1px solid rgba(216, 195, 165, 0.6);
+  margin-bottom: 12px;
+}
+
+.canal-item:last-of-type {
+  margin-bottom: 18px;
+}
+
+.canal-icone {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  background: var(--marrom-escuro);
+  color: var(--dourado);
+  display: grid;
+  place-items: center;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+.canal-item strong {
+  display: block;
+  color: var(--marrom-escuro);
+  font-size: 0.96rem;
+  margin-bottom: 2px;
+}
+
+.canal-item span,
+.canal-item a {
+  font-size: 0.95rem;
+}
+
+.btn-whatsapp-inst {
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 13px 20px;
+  border-radius: 6px;
+  background: #3f6d27;
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.btn-whatsapp-inst:hover {
+  background: #335920;
+  transform: translateY(-2px);
+}
+
+/* ================= LISTAS & PASSOS ================= */
 .lista-institucional {
-  padding-left: 24px;
-  margin: 0 0 20px;
+  padding-left: 22px;
+  margin: 0 0 18px;
 }
 
 .lista-institucional li + li {
-  margin-top: 12px;
+  margin-top: 10px;
 }
 
+.passos-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.passo-card {
+  padding: 22px 18px;
+  background: var(--branco);
+  border: 1px solid var(--bege);
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(29, 15, 8, 0.05);
+}
+
+.passo-numero {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--marrom-escuro);
+  color: var(--dourado);
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  margin-bottom: 12px;
+}
+
+.passo-card h3 {
+  margin: 0 0 8px;
+  font-size: 1.04rem;
+}
+
+.passo-card p {
+  margin: 0;
+  font-size: 0.94rem;
+}
+
+/* ================= TABELA INSTITUCIONAL ================= */
+.tabela-institucional-wrap {
+  overflow-x: auto;
+  margin-top: 14px;
+}
+
+.tabela-institucional {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.tabela-institucional th {
+  background: var(--marrom-escuro);
+  color: var(--dourado);
+  text-align: left;
+  padding: 12px 14px;
+  font-weight: 700;
+}
+
+.tabela-institucional td {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--bege);
+  color: #5a4638;
+}
+
+.tabela-institucional tr:nth-child(even) td {
+  background: rgba(216, 195, 165, 0.14);
+}
+
+/* ================= CTA RODAPÉ ================= */
 .chamada-rodape {
-  padding: 28px;
+  padding: 34px 28px;
   text-align: center;
   background: var(--marrom-escuro);
-  border-radius: 6px;
+  border: 1px solid rgba(209, 138, 50, 0.45);
+  border-radius: 12px;
+  box-shadow: var(--sombra);
 }
 
 .chamada-rodape h2 {
+  font-family: 'Rye', serif;
   color: var(--dourado);
+  margin-bottom: 10px;
 }
 
 .chamada-rodape p {
   color: var(--branco);
+  max-width: 620px;
+  margin: 0 auto 20px;
+}
+
+.acoes-chamada {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
 }
 
 .btn-institucional-acao {
-  display: inline-block;
-  padding: 12px 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 24px;
   background: var(--dourado);
   color: var(--marrom-escuro);
   border: 0;
-  border-radius: 4px;
+  border-radius: 6px;
   font: inherit;
   font-weight: 700;
   text-decoration: none;
   text-align: center;
   cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
 }
 
 .btn-institucional-acao:hover {
   background: var(--bege);
+  transform: translateY(-2px);
 }
 
+.btn-institucional-secundario {
+  background: transparent;
+  color: var(--branco);
+  border: 1.5px solid var(--dourado);
+}
+
+.btn-institucional-secundario:hover {
+  background: rgba(209, 138, 50, 0.18);
+  color: var(--branco);
+}
+
+/* ================= FORMULÁRIO ================= */
 .campo-institucional {
   display: flex;
   flex-direction: column;
@@ -150,6 +374,7 @@
 
 .campo-institucional label {
   font-weight: 600;
+  color: var(--marrom-escuro);
 }
 
 .campo-institucional input,
@@ -157,12 +382,21 @@
 .campo-institucional textarea {
   width: 100%;
   min-width: 0;
-  padding: 12px;
+  padding: 12px 14px;
   border: 1px solid var(--bege);
-  border-radius: 4px;
+  border-radius: 6px;
   background: #fff;
   color: var(--texto-escuro);
   font: inherit;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.campo-institucional input:focus,
+.campo-institucional select:focus,
+.campo-institucional textarea:focus {
+  outline: none;
+  border-color: var(--dourado);
+  box-shadow: 0 0 0 3px rgba(209, 138, 50, 0.16);
 }
 
 .campo-institucional textarea {
@@ -176,26 +410,46 @@
 
 .pagina-institucional .mensagem-contato:not(:empty) {
   margin: 16px 0 0;
-  padding: 12px;
-  background: #f1e8dc;
-  border-left: 3px solid var(--dourado);
+  padding: 14px;
+  border-radius: 6px;
+  background: rgba(156, 176, 128, 0.22);
+  border-left: 4px solid #3f6d27;
+  color: #2f541b;
+  font-weight: 600;
 }
 
+/* ================= RESPONSIVIDADE ================= */
 @media (max-width: 992px) {
   .pagina-institucional {
     margin-top: 36px;
   }
+
+  .pilares-cards-4,
+  .passos-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 768px) {
+  .pagina-institucional {
+    padding: 0 16px;
+  }
+
+  .cabecalho-institucional {
+    padding: 26px 18px;
+  }
+
   .grid-contato,
-  .pilares-cards {
+  .grid-2-colunas,
+  .pilares-cards,
+  .pilares-cards-4,
+  .passos-grid {
     grid-template-columns: 1fr;
   }
 
   .bloco-conteudo-historia,
   .card-pilar,
   .formulario-contato-card {
-    padding: 22px;
+    padding: 20px;
   }
 }
