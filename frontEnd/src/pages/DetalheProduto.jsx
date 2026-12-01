@@ -7,7 +7,6 @@ import {
   FaShareAlt,
   FaShieldAlt,
   FaShoppingCart,
-  FaStar,
   FaStore,
   FaTruck,
   FaUndo
@@ -109,7 +108,6 @@ export default function DetalheProduto() {
   const imagemAtual = galeria[imagemAtiva] || galeria[0]
 
   const freteGratis = preco * quantidade >= 299
-  const parcela = preco / 12
 
   const destaques = produto.descricao
     ? produto.descricao
@@ -206,7 +204,7 @@ export default function DetalheProduto() {
         <section className="informacoes-detalhe" aria-label="Informações do produto">
           <div className="info-topo-linha">
             <span className="info-condicao">
-              Novo <span aria-hidden="true">|</span> {categoriasNomes.join(' · ')}
+              {categoriasNomes.join(' · ')}
             </span>
             <button
               type="button"
@@ -221,26 +219,12 @@ export default function DetalheProduto() {
 
           <h1>{nome}</h1>
 
-          <div className="info-avaliacao" aria-label="Avaliação 4.9 de 5 estrelas">
-            <span className="nota-numero">4.9</span>
-            <span className="estrelas" aria-hidden="true">
-              <FaStar /><FaStar /><FaStar /><FaStar /><FaStar />
-            </span>
-            <span className="qtd-avaliacoes">(Loja Oficial Ranch 22)</span>
-          </div>
-
           {produto.destaque && (
             <span className="badge-destaque-produto">DESTAQUE RANCH 22</span>
           )}
 
           <div className="bloco-preco-detalhe">
             <strong className="preco-detalhe">{formatarMoeda(preco)}</strong>
-            <p className="parcelamento-detalhe">
-              em <span>12x {formatarMoeda(parcela)}</span> sem juros
-            </p>
-            <span className="meios-pagamento-texto">
-              Aceitamos Pix, cartão de crédito e boleto
-            </span>
           </div>
 
           {precisaTamanho && (
