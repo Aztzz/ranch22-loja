@@ -75,7 +75,7 @@ function Contato() {
               <div>
                 <strong>WhatsApp Principal</strong>
                 <a href={linkWhatsApp('Olá! Gostaria de falar com o atendimento da Ranch 22.')} target="_blank" rel="noopener noreferrer">
-                  (34) 99999-8888
+                  (34) 99669-5900
                 </a>
               </div>
             </div>

@@ -1,5 +1,6 @@
 import { NavLink } from 'react-router-dom'
-import { FaInstagram, FaFacebookF, FaWhatsapp } from 'react-icons/fa'
+import { FaInstagram, FaWhatsapp } from 'react-icons/fa'
+import { linkWhatsApp } from '../utils/whatsapp'
 
 function Footer() {
   return (
@@ -41,7 +42,7 @@ function Footer() {
           <aside className="logosSociais">
 
             <a
-              href="https://instagram.com/"
+              href="https://www.instagram.com/lojaranch22?jplx=enpnb3ltaXp5cjg2"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Instagram"
@@ -50,16 +51,7 @@ function Footer() {
             </a>
 
             <a
-              href="https://facebook.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Facebook"
-            >
-              <FaFacebookF />
-            </a>
-
-            <a
-              href="https://wa.me/5534999998888"
+              href={linkWhatsApp()}
               target="_blank"
               rel="noopener noreferrer"
               aria-label="WhatsApp"
@@ -70,7 +62,7 @@ function Footer() {
           </aside>
 
           <aside className="contatosFooter">
-            <p>(34) 99999-8888</p>
+            <p>(34) 99669-5900</p>
             <p>contato@ranch22.com.br</p>
           </aside>
 

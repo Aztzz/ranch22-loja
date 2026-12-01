@@ -102,7 +102,7 @@ nav {
 
 
 .carrossel {
-  width: 100vw;
+  width: 100%;
   height: 100vh;
   position: relative;
   overflow: hidden;
@@ -736,13 +736,25 @@ footer {
   }
 
   .carrossel {
-    height: 70vh; /* Ajuste no mobile */
+    height: clamp(380px, 62vh, 560px);
+    margin-bottom: 2rem;
   }
 
   .carrossel .conteudo-banner {
-    margin-left: 5%;
-    padding-right: 5%;
+    margin-left: 0;
+    width: 100%;
+    max-width: 100%;
+    padding: 0 64px 24px;
   }
+
+  .seta {
+    width: 38px;
+    height: 38px;
+    font-size: 20px;
+  }
+
+  .esquerda { left: 12px; }
+  .direita { right: 12px; }
 
   .secoes1 {
     grid-template-columns: 1fr;
@@ -1302,6 +1314,69 @@ footer {
 }
 
 @media (max-width: 700px) {
+  .carrossel {
+    height: auto;
+    min-height: 320px;
+    margin-bottom: 1.5rem;
+  }
+  .carrossel .banner {
+    min-height: 320px;
+    padding: 36px 0 64px;
+  }
+  .carrossel .banner::before {
+    background: linear-gradient(
+      180deg,
+      rgba(15, 8, 4, 0.72) 0%,
+      rgba(15, 8, 4, 0.58) 55%,
+      rgba(15, 8, 4, 0.82) 100%
+    );
+  }
+  .carrossel .conteudo-banner {
+    padding: 0 24px;
+    text-align: center;
+  }
+  .carrossel .conteudo-banner h1 {
+    font-size: clamp(1.5rem, 6.5vw, 2.2rem);
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+  }
+  .carrossel .conteudo-banner p {
+    font-size: 0.95rem;
+    line-height: 1.45;
+    margin-bottom: 16px;
+  }
+  .carrossel .conteudo-banner br {
+    display: none;
+  }
+  .Coleção {
+    padding: 12px 22px;
+    font-size: 12px;
+    letter-spacing: 1.2px;
+  }
+  .seta {
+    top: auto;
+    bottom: 12px;
+    transform: none;
+    width: 34px;
+    height: 34px;
+    font-size: 15px;
+  }
+  .seta:hover {
+    transform: none;
+  }
+  .esquerda { left: 16px; }
+  .direita { right: 16px; }
+  .carrossel .bolinhas {
+    bottom: 24px;
+    gap: 8px;
+  }
+  .carrossel .bolinhas .bolinha {
+    width: 9px;
+    height: 9px;
+  }
+  .carrossel .bolinhas .bolinha.ativa {
+    width: 24px;
+  }
   .secao-cabecalho-vantagens {
     margin: 22px 0 28px;
     margin-left: calc(50% - 50vw);
