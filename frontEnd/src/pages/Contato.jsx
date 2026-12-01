@@ -8,9 +8,6 @@ function Contato() {
     nome: '',
     whatsapp: '',
     email: '',
-    cidade: '',
-    categoria: '',
-    tamanho: '',
     assunto: 'Dúvida sobre produtos',
     mensagem: ''
   })
@@ -22,9 +19,6 @@ function Contato() {
       `Olá, Ranch 22! Meu nome é ${formContato.nome.trim()}.`,
       formContato.whatsapp.trim() && `WhatsApp: ${formContato.whatsapp.trim()}`,
       formContato.email.trim() && `E-mail: ${formContato.email.trim()}`,
-      formContato.cidade.trim() && `Cidade/UF: ${formContato.cidade.trim()}`,
-      formContato.categoria && `Peça de interesse: ${formContato.categoria}`,
-      formContato.tamanho.trim() && `Tamanho / Numeração: ${formContato.tamanho.trim()}`,
       `Assunto: ${formContato.assunto}`,
       formContato.mensagem.trim() && `Mensagem: ${formContato.mensagem.trim()}`
     ]
@@ -169,64 +163,19 @@ function Contato() {
                 </div>
               </div>
 
-              <div className="campo-duplo">
-                <div className="campo-grupo">
-                  <label htmlFor="contato-cidade">Cidade / Estado</label>
-                  <input
-                    id="contato-cidade"
-                    type="text"
-                    placeholder="Ex: Uberlândia - MG"
-                    value={formContato.cidade}
-                    onChange={e => setFormContato({ ...formContato, cidade: e.target.value })}
-                  />
-                </div>
-
-                <div className="campo-grupo">
-                  <label htmlFor="contato-assunto">Assunto</label>
-                  <select
-                    id="contato-assunto"
-                    value={formContato.assunto}
-                    onChange={e => setFormContato({ ...formContato, assunto: e.target.value })}
-                  >
-                    <option value="Dúvida sobre produtos">Dúvida sobre produtos</option>
-                    <option value="Tamanho e medidas">Tamanho e medidas</option>
-                    <option value="Consultoria de look country">Consultoria de look country</option>
-                    <option value="Trocas e devoluções">Trocas e devoluções</option>
-                    <option value="Outros assuntos">Outros assuntos</option>
-                  </select>
-                </div>
-              </div>
-
-              <div className="campo-duplo">
-                <div className="campo-grupo">
-                  <label htmlFor="contato-categoria">Roupa ou Peça de Interesse</label>
-                  <select
-                    id="contato-categoria"
-                    value={formContato.categoria}
-                    onChange={e => setFormContato({ ...formContato, categoria: e.target.value })}
-                  >
-                    <option value="">Selecione (opcional)</option>
-                    <option value="Camisas Masculinas / Femininas">Camisas</option>
-                    <option value="Botas Texanas / Botinas">Botas</option>
-                    <option value="Calçados Casuais">Calçados</option>
-                    <option value="Jaquetas Jeans / Lona">Jaquetas</option>
-                    <option value="Calças Jeans / Sarja">Calças</option>
-                    <option value="Chapéus de Feltro / Palha">Chapéus</option>
-                    <option value="Cintos, Fivelas e Acessórios">Acessórios</option>
-                    <option value="Bolsas, Canecas e Outros">Outros</option>
-                  </select>
-                </div>
-
-                <div className="campo-grupo">
-                  <label htmlFor="contato-tamanho">Tamanho ou Numeração</label>
-                  <input
-                    id="contato-tamanho"
-                    type="text"
-                    placeholder="Ex: M, G, 40 ou 42"
-                    value={formContato.tamanho}
-                    onChange={e => setFormContato({ ...formContato, tamanho: e.target.value })}
-                  />
-                </div>
+              <div className="campo-grupo">
+                <label htmlFor="contato-assunto">Assunto</label>
+                <select
+                  id="contato-assunto"
+                  value={formContato.assunto}
+                  onChange={e => setFormContato({ ...formContato, assunto: e.target.value })}
+                >
+                  <option value="Dúvida sobre produtos">Dúvida sobre produtos</option>
+                  <option value="Tamanho e medidas">Tamanho e medidas</option>
+                  <option value="Consultoria de look country">Consultoria de look country</option>
+                  <option value="Trocas e devoluções">Trocas e devoluções</option>
+                  <option value="Outros assuntos">Outros assuntos</option>
+                </select>
               </div>
 
               <div className="campo-grupo">
