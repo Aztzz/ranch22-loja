@@ -2,8 +2,6 @@ import { useEffect, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import {
   FaCheckCircle,
-  FaHeart,
-  FaRegHeart,
   FaShareAlt,
   FaShieldAlt,
   FaShoppingCart,
@@ -36,7 +34,6 @@ export default function DetalheProduto() {
   const [tamanho, setTamanho] = useState('')
   const [erroTamanho, setErroTamanho] = useState(false)
   const [adicionado, setAdicionado] = useState(false)
-  const [favorito, setFavorito] = useState(false)
   const [copiado, setCopiado] = useState(false)
   const [imagemAtiva, setImagemAtiva] = useState(0)
   const { adicionarItem } = useCarrinho()
@@ -206,15 +203,6 @@ export default function DetalheProduto() {
             <span className="info-condicao">
               {categoriasNomes.join(' · ')}
             </span>
-            <button
-              type="button"
-              className={`btn-favorito ${favorito ? 'ativo' : ''}`}
-              onClick={() => setFavorito(v => !v)}
-              aria-label={favorito ? 'Remover dos favoritos' : 'Adicionar aos favoritos'}
-              aria-pressed={favorito}
-            >
-              {favorito ? <FaHeart aria-hidden="true" /> : <FaRegHeart aria-hidden="true" />}
-            </button>
           </div>
 
           <h1>{nome}</h1>
