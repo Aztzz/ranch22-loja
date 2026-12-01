@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.py[cod]
+.vercel/
+frontEnd/node_modules/
+frontEnd/dist/
+.DS_Store
+Thumbs.db
