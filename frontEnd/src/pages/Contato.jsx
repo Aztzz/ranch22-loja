@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { FaClock, FaEnvelope, FaMapMarkerAlt, FaShieldAlt, FaTruck, FaWhatsapp } from 'react-icons/fa'
+import { FaClock, FaEnvelope, FaInstagram, FaMapMarkerAlt, FaShieldAlt, FaTruck, FaWhatsapp } from 'react-icons/fa'
 import { linkWhatsApp } from '../utils/whatsapp'
 import './Institucional.css'
 
@@ -81,6 +81,20 @@ function Contato() {
             </div>
 
             <div className="canal-item">
+              <div className="canal-icone" aria-hidden="true"><FaInstagram /></div>
+              <div>
+                <strong>Instagram</strong>
+                <a
+                  href="https://www.instagram.com/lojaranch22?jplx=enpnb3ltaXp5cjg2"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  @lojaranch22
+                </a>
+              </div>
+            </div>
+
+            <div className="canal-item">
               <div className="canal-icone" aria-hidden="true"><FaEnvelope /></div>
               <div>
                 <strong>E-mail de Suporte & Pós-Venda</strong>
@@ -111,15 +125,6 @@ function Contato() {
                 <span>Retorno no WhatsApp em minutos durante o expediente • Despacho em até 1 dia útil</span>
               </div>
             </div>
-
-            <a
-              className="btn-whatsapp-inst"
-              href={linkWhatsApp('Olá! Preciso de atendimento na Ranch 22.')}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <FaWhatsapp aria-hidden="true" /> Iniciar conversa rápida no WhatsApp
-            </a>
           </section>
 
           <section className="form-contato-card">
@@ -274,6 +279,23 @@ function Contato() {
             </article>
           </div>
         </section>
+
+        <div className="chamada-rodape" style={{ marginTop: '28px' }}>
+          <h2>Nos conheça melhor</h2>
+          <p>
+            Acompanhe novidades, bastidores, lançamentos e looks completos diretamente no nosso Instagram oficial.
+          </p>
+          <div className="acoes-chamada">
+            <a
+              className="btn-institucional-acao"
+              href="https://www.instagram.com/lojaranch22?jplx=enpnb3ltaXp5cjg2"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <FaInstagram aria-hidden="true" /> Seguir @lojaranch22 no Instagram
+            </a>
+          </div>
+        </div>
       </div>
     </main>
   )

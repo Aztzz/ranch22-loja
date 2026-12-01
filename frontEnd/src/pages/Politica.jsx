@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { FaDatabase, FaEnvelope, FaLock, FaUserShield, FaWhatsapp } from 'react-icons/fa'
+import { FaEnvelope, FaWhatsapp } from 'react-icons/fa'
 import './Institucional.css'
 
 function Politica() {
@@ -15,36 +15,14 @@ function Politica() {
           </p>
         </header>
 
-        <div className="pilares-cards">
-          <section className="card-pilar">
-            <div className="icone-card-inst" aria-hidden="true"><FaUserShield /></div>
-            <h2>Finalidade clara</h2>
-            <p>
-              Coletamos apenas o necessário para identificar sua conta, manter seu carrinho salvo e atender
-              seus pedidos com segurança.
-            </p>
-          </section>
-
-          <section className="card-pilar">
-            <div className="icone-card-inst" aria-hidden="true"><FaLock /></div>
-            <h2>Senhas protegidas</h2>
-            <p>
-              Todas as senhas são convertidas em hash criptográfico SHA-256 antes do armazenamento, nunca
-              ficando visíveis em texto aberto.
-            </p>
-          </section>
-
-          <section className="card-pilar">
-            <div className="icone-card-inst" aria-hidden="true"><FaDatabase /></div>
-            <h2>Controle no navegador</h2>
-            <p>
-              Sessão e carrinho ficam sob seu controle no navegador e podem ser apagados a qualquer momento
-              ao sair da conta.
-            </p>
-          </section>
-        </div>
-
         <section className="bloco-conteudo-historia">
+          <h2>Compromissos principais com a sua privacidade</h2>
+          <ul className="lista-institucional">
+            <li><strong>Finalidade clara:</strong> coletamos apenas o necessário para identificar sua conta, manter seu carrinho salvo e atender seus pedidos com segurança.</li>
+            <li><strong>Senhas protegidas:</strong> todas as senhas são convertidas em hash criptográfico SHA-256 antes do armazenamento, nunca ficando visíveis em texto aberto.</li>
+            <li><strong>Controle no navegador:</strong> sessão e carrinho ficam sob seu controle no navegador e podem ser apagados a qualquer momento ao sair da conta.</li>
+          </ul>
+
           <article className="topico-politica">
             <h2>1. Introdução, Abrangência e Aceitação</h2>
             <p>
