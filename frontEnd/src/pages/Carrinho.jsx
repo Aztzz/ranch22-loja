@@ -6,8 +6,6 @@ import { formatarMoeda } from '../utils/moeda'
 import { linkWhatsApp } from '../utils/whatsapp'
 import './Carrinho.css'
 
-const FRETE_PADRAO = 35.0
-
 const lerUsuario = () => {
   try {
     return JSON.parse(localStorage.getItem('usuario_ranch22'))
@@ -44,8 +42,7 @@ export default function Carrinho() {
     )
   }
 
-  const frete = itens.length ? FRETE_PADRAO : 0
-  const totalPedido = Math.max(0, totalPreco + frete)
+  const totalPedido = Math.max(0, totalPreco)
 
   const mudarQtd = (id, delta) => {
     alterarQuantidade(id, delta)
@@ -62,7 +59,7 @@ export default function Carrinho() {
     const texto = [
       'Olá! Gostaria de finalizar meu pedido na Ranch 22:',
       ...itens.map((i) => `• ${i.quantidade}x ${i.titulo}${i.tamanho ? ' (tamanho ' + i.tamanho + ')' : ''} — ${formatarMoeda(i.preco * i.quantidade)}`),
-      `Frete: ${formatarMoeda(frete)}`,
+      `Frete: Grátis`,
       `*Total: ${formatarMoeda(totalPedido)}*`
     ].join('\n')
 
@@ -159,7 +156,7 @@ export default function Carrinho() {
             </div>
             <div className="linha-resumo">
               <span>Frete</span>
-              <strong>{formatarMoeda(frete)}</strong>
+              <strong style={{ color: '#3f6d27' }}>Grátis</strong>
             </div>
             <div className="linha-resumo desconto-resumo">
               <span>Descontos</span>

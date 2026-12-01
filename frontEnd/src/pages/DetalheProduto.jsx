@@ -104,8 +104,6 @@ export default function DetalheProduto() {
       : []
   const imagemAtual = galeria[imagemAtiva] || galeria[0]
 
-  const freteGratis = preco * quantidade >= 299
-
   const destaques = produto.descricao
     ? produto.descricao
         .split(/(?<=[.!?])\s+|\n+/)
@@ -268,16 +266,10 @@ export default function DetalheProduto() {
         {/* Coluna 3: Caixa de Compra (Buy Box) */}
         <aside className="compra-detalhe" aria-label="Comprar produto">
           <div className="compra-frete">
-            <span className="badge-frete">
-              {freteGratis ? 'FRETE GRÁTIS' : 'ENVIO PARA TODO O BRASIL'}
-            </span>
+            <span className="badge-frete">FRETE GRÁTIS</span>
             <p className="frete-prazo">
               <FaTruck aria-hidden="true" />
-              <span>
-                {freteGratis
-                  ? 'Entrega gratuita para este pedido.'
-                  : 'Frete fixo padrão ou grátis acima de R$ 299,00.'}
-              </span>
+              <span>Entrega gratuita para este pedido.</span>
             </p>
             <Link to="/SERVICOS" className="link-auxiliar-compra">
               Ver formas de envio e prazos
