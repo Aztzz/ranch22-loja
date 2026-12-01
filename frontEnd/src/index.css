@@ -1263,7 +1263,7 @@ footer {
   align-items: center;
   justify-content: center;
   gap: 10px;
-  background: #25d366;
+  background: #3f6d27;
   color: #ffffff;
   border: none;
   padding: 14px;
@@ -1272,13 +1272,13 @@ footer {
   border-radius: 6px;
   cursor: pointer;
   transition: var(--transicao);
-  box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+  box-shadow: 0 4px 12px rgba(63, 109, 39, 0.22);
 }
 
 .btn-enviar-contato:hover {
-  background: #1eb855;
+  background: #335920;
   transform: translateY(-2px);
-  box-shadow: 0 8px 20px rgba(37, 211, 102, 0.4);
+  box-shadow: 0 8px 18px rgba(63, 109, 39, 0.3);
 }
 
 /* ================= RESPONSIVIDADE ADICIONAL ================= */
