@@ -34,11 +34,27 @@ function Contato() {
           </p>
         </header>
 
+        <section className="bloco-conteudo-historia">
+          <h2>Atendimento direto e sem burocracia</h2>
+          <p>
+            Na Ranch 22, você conversa diretamente com pessoas que conhecem cada peça do catálogo. Seja
+            para confirmar a medida de uma camisa, consultar a disponibilidade de uma numeração específica
+            de bota, acompanhar uma entrega ou solicitar uma troca, nosso time está pronto para responder
+            com agilidade e clareza.
+          </p>
+          <p>
+            Para tornar o atendimento ainda mais rápido, você pode preencher o formulário ao lado — ele
+            organiza todas as informações automaticamente e abre a conversa pronta no nosso WhatsApp — ou
+            utilizar qualquer um dos canais listados abaixo.
+          </p>
+        </section>
+
         <div className="grid-contato">
           <section className="bloco-conteudo-historia">
             <h2>Canais de atendimento</h2>
             <p>
-              Nosso atendimento é rápido e personalizado. Escolha o canal que preferir para falar com a Ranch 22:
+              Escolha o canal de sua preferência. Todas as mensagens recebidas fora do horário comercial são
+              respondidas logo no início do próximo dia útil.
             </p>
 
             <div className="canal-item">
@@ -54,7 +70,7 @@ function Contato() {
             <div className="canal-item">
               <div className="canal-icone" aria-hidden="true"><FaEnvelope /></div>
               <div>
-                <strong>E-mail</strong>
+                <strong>E-mail de Suporte</strong>
                 <a href="mailto:contato@ranch22.com.br">contato@ranch22.com.br</a>
               </div>
             </div>
@@ -70,8 +86,8 @@ function Contato() {
             <div className="canal-item">
               <div className="canal-icone" aria-hidden="true"><FaMapMarkerAlt /></div>
               <div>
-                <strong>Abrangência</strong>
-                <span>Loja online com envio grátis para todo o Brasil</span>
+                <strong>Abrangência de entrega</strong>
+                <span>Loja online com envio grátis para todos os estados do Brasil</span>
               </div>
             </div>
 
@@ -87,7 +103,10 @@ function Contato() {
 
           <section className="formulario-contato-card">
             <h2>Envie sua mensagem</h2>
-            <p>Preencha os campos abaixo para iniciar o atendimento direto no nosso WhatsApp.</p>
+            <p>
+              Preencha os campos abaixo com os detalhes da sua dúvida. Ao enviar, seu WhatsApp será aberto
+              com a mensagem já formatada para nossa equipe.
+            </p>
             <form onSubmit={enviarContato} onChange={() => setMensagem('')}>
               <div className="campo-institucional">
                 <label htmlFor="contato-nome">Nome completo *</label>
@@ -138,7 +157,7 @@ function Contato() {
                   id="contato-mensagem"
                   name="mensagem"
                   rows={5}
-                  placeholder="Descreva como podemos ajudar você..."
+                  placeholder="Informe o nome da peça, tamanho desejado ou descreva como podemos ajudar..."
                   value={textoMensagem}
                   onChange={e => setTextoMensagem(e.target.value)}
                   required
@@ -152,6 +171,15 @@ function Contato() {
             </form>
           </section>
         </div>
+
+        <section className="bloco-conteudo-historia" style={{ marginTop: '24px' }}>
+          <h2>Perguntas frequentes antes do contato</h2>
+          <ul className="lista-institucional">
+            <li><strong>Como finalizo minha compra?</strong> Adicione as peças desejadas com o tamanho ou numeração escolhida ao carrinho e clique em <em>Finalizar pelo WhatsApp</em> para combinar o pagamento e o envio com frete grátis.</li>
+            <li><strong>Posso tirar dúvidas sobre medidas antes de comprar?</strong> Sim! Basta informar o nome do produto e sua altura/peso ou número habitual de calçado que enviamos a recomendação ideal.</li>
+            <li><strong>Qual o prazo para retorno por e-mail?</strong> Mensagens enviadas para <code>contato@ranch22.com.br</code> são respondidas em até 1 dia útil.</li>
+          </ul>
+        </section>
       </div>
     </main>
   )
