@@ -179,7 +179,7 @@ function Login() {
           </div>
         ) : (
           <>
-            <div className="abas-login" role="tablist">
+            <div className={`abas-login ${modo === 'cadastro' ? 'cadastro' : ''}`} role="tablist">
               <button
                 type="button"
                 className={`aba-btn ${modo === 'login' ? 'ativa' : ''}`}
@@ -203,7 +203,7 @@ function Login() {
                   <input
                     id="login-email"
                     type="email"
-                    placeholder="cliente@ranch22.com.br"
+                    placeholder="Ex: voce@gmail.com"
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     required
@@ -254,7 +254,7 @@ function Login() {
                   <input
                     id="cad-email"
                     type="email"
-                    placeholder="seu@email.com"
+                    placeholder="Ex: voce@gmail.com"
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     required
