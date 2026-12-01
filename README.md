@@ -226,6 +226,8 @@ Aplicação disponível em `http://localhost:5173` (com proxy automático de `/a
 ## 👥 10. Equipe do Projeto
 
 > *Preencha abaixo os nomes dos integrantes para a apresentação:*
-- **Integrante 1:** *(Nome completo)*
-- **Integrante 2:** *(Nome completo)*
-- **Integrante 3:** *(Nome completo)*
+- **Integrante 1:** *Antonio*
+- **Integrante 2:** *Marcelo*
+- **Integrante 3:** *Gabrielly*
+- **Integrante 4:** *Victor*
+- **Integrante 5:** *Julia*
