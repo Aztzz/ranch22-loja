@@ -28,7 +28,7 @@ function Perfil() {
     <main className="pagina-perfil">
       <header className="perfil-cabecalho">
         <h1>ÁREA DO CLIENTE</h1>
-        <p>Acompanhe seus dados e pedidos na Ranch 22</p>
+        <p>Confira os dados da sua conta na Ranch 22</p>
       </header>
 
       {usuario ? (
@@ -54,41 +54,6 @@ function Perfil() {
               <strong>Perfil</strong>
               <span>{usuario.tipo === 'admin' ? 'Administrador' : 'Cliente'}</span>
             </div>
-            <div className="card-dado">
-              <strong>Localização</strong>
-              <span>{usuario.cidade || 'Uberlândia - MG'}</span>
-            </div>
-          </div>
-
-          <div className="pedidos-secao">
-            <h3>Meus Pedidos Recentes</h3>
-            <table className="tabela-pedidos">
-              <thead>
-                <tr>
-                  <th>Nº Pedido</th>
-                  <th>Data</th>
-                  <th>Itens</th>
-                  <th>Total</th>
-                  <th>Status</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>#2284</td>
-                  <td>04/11/2026</td>
-                  <td>Bota DGO Couro Nobre (41)</td>
-                  <td>R$ 900,00</td>
-                  <td><span className="status-pedido entregue">Entregue</span></td>
-                </tr>
-                <tr>
-                  <td>#2291</td>
-                  <td>08/11/2026</td>
-                  <td>Jaqueta Ariat Softshell (G)</td>
-                  <td>R$ 1.500,00</td>
-                  <td><span className="status-pedido em-transito">Em Transporte</span></td>
-                </tr>
-              </tbody>
-            </table>
           </div>
 
           <div className="resumo-sacola" style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
@@ -97,6 +62,9 @@ function Perfil() {
                 Cadastrar / Gerenciar Produtos
               </NavLink>
             )}
+            <NavLink to="/CARRINHO" className="butaodevermais">
+              Ir para o Carrinho
+            </NavLink>
             <NavLink to="/" className="butaodevermais">
               Explorar Loja
             </NavLink>
@@ -106,7 +74,7 @@ function Perfil() {
         <section className="card-autenticacao" style={{ textAlign: 'center', padding: '32px' }}>
           <h2>Você ainda não entrou na sua conta</h2>
           <p style={{ margin: '12px 0 24px', color: '#66564a' }}>
-            Faça login ou crie seu cadastro para visualizar seus dados e pedidos.
+            Faça login ou crie seu cadastro para acessar sua conta.
           </p>
           <NavLink to="/LOGIN" className="btn-autenticar" style={{ display: 'inline-block', textDecoration: 'none' }}>
             Ir para Login / Cadastro
