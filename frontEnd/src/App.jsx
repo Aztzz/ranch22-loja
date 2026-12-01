@@ -21,7 +21,6 @@ import Politica from './pages/Politica'
 import Servicos from './pages/Servicos'
 import Carrinho from './pages/Carrinho'
 import Login from './pages/Login'
-import Perfil from './pages/Perfil'
 import Pesquisa from './pages/Pesquisa'
 import CadastrarProduto from './pages/CadastrarProduto'
 import NaoEncontrada from './pages/NaoEncontrada'
@@ -39,8 +38,6 @@ function App() {
 
         <Route path="/LOGIN" element={<Login />} />
         <Route path="/login" element={<Login />} />
-        <Route path="/PERFIL" element={<Perfil />} />
-        <Route path="/perfil" element={<Perfil />} />
         <Route path="/CADASTRO" element={<Login />} />
         <Route path="/cadastro" element={<Login />} />
         <Route path="/PESQUISA" element={<Pesquisa />} />

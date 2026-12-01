@@ -161,10 +161,6 @@ function Login() {
             </div>
 
             <div className="minimal-links" role="navigation" aria-label="Ações da conta">
-              <NavLink to="/PERFIL">
-                <span>Meu Perfil</span>
-                <span className="minimal-seta" aria-hidden="true">›</span>
-              </NavLink>
               <NavLink to="/CARRINHO">
                 <span>Meu Carrinho</span>
                 <span className="minimal-seta" aria-hidden="true">›</span>
