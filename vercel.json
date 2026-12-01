@@ -20,11 +20,20 @@
       "dest": "/api/index.py"
     },
     {
-      "handle": "filesystem"
+      "src": "/assets/(.*)",
+      "dest": "/frontEnd/assets/$1"
+    },
+    {
+      "src": "/static/(.*)",
+      "dest": "/frontEnd/static/$1"
+    },
+    {
+      "src": "/(.*\\.(?:svg|png|jpg|jpeg|webp|ico|json|html))",
+      "dest": "/frontEnd/$1"
     },
     {
       "src": "/(.*)",
-      "dest": "/index.html"
+      "dest": "/frontEnd/index.html"
     }
   ]
 }
