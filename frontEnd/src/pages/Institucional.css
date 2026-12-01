@@ -418,6 +418,78 @@
   font-weight: 600;
 }
 
+/* ================= LINHA DO TEMPO, FAQ & TÓPICOS ================= */
+.timeline-ranch {
+  display: grid;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.timeline-item {
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+  padding: 18px;
+  border-radius: 10px;
+  background: rgba(216, 195, 165, 0.14);
+  border-left: 4px solid var(--dourado);
+}
+
+.timeline-ano {
+  font-family: 'Rye', serif;
+  font-size: 1.2rem;
+  color: var(--marrom-escuro);
+}
+
+.timeline-item h3 {
+  margin: 0 0 6px;
+}
+
+.timeline-item p {
+  margin: 0;
+}
+
+.faq-lista {
+  display: grid;
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.faq-item {
+  padding: 18px;
+  border-radius: 8px;
+  background: rgba(216, 195, 165, 0.14);
+  border: 1px solid rgba(216, 195, 165, 0.6);
+}
+
+.faq-item h3 {
+  margin: 0 0 8px;
+  color: var(--marrom-escuro);
+}
+
+.faq-item p {
+  margin: 0;
+}
+
+.topico-politica {
+  padding-bottom: 22px;
+  margin-bottom: 22px;
+  border-bottom: 1px solid rgba(216, 195, 165, 0.65);
+}
+
+.topico-politica:last-child {
+  padding-bottom: 0;
+  margin-bottom: 0;
+  border-bottom: 0;
+}
+
+.campo-duplo {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
 /* ================= RESPONSIVIDADE ================= */
 @media (max-width: 992px) {
   .pagina-institucional {
@@ -433,6 +505,12 @@
 @media (max-width: 768px) {
   .pagina-institucional {
     padding: 0 16px;
+  }
+
+  .timeline-item,
+  .campo-duplo {
+    grid-template-columns: 1fr;
+    gap: 8px;
   }
 
   .cabecalho-institucional {

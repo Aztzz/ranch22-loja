@@ -1,26 +1,38 @@
 import { useState } from 'react'
-import { FaClock, FaEnvelope, FaMapMarkerAlt, FaWhatsapp } from 'react-icons/fa'
+import { FaClock, FaEnvelope, FaMapMarkerAlt, FaShieldAlt, FaTruck, FaWhatsapp } from 'react-icons/fa'
 import { linkWhatsApp } from '../utils/whatsapp'
 import './Institucional.css'
 
 function Contato() {
-  const [nome, setNome] = useState('')
-  const [email, setEmail] = useState('')
-  const [assunto, setAssunto] = useState('')
-  const [textoMensagem, setTextoMensagem] = useState('')
-  const [mensagem, setMensagem] = useState('')
+  const [formContato, setFormContato] = useState({
+    nome: '',
+    whatsapp: '',
+    email: '',
+    cidade: '',
+    categoria: '',
+    tamanho: '',
+    assunto: 'Dúvida sobre produtos',
+    mensagem: ''
+  })
+  const [statusEnvio, setStatusEnvio] = useState('')
 
   function enviarContato(evento) {
     evento.preventDefault()
     const resumo = [
-      `Olá, Ranch 22! Meu nome é ${nome.trim()}.`,
-      `E-mail: ${email.trim()}`,
-      `Assunto: ${assunto}`,
-      `Mensagem: ${textoMensagem.trim()}`
-    ].join('\n')
+      `Olá, Ranch 22! Meu nome é ${formContato.nome.trim()}.`,
+      formContato.whatsapp.trim() && `WhatsApp: ${formContato.whatsapp.trim()}`,
+      formContato.email.trim() && `E-mail: ${formContato.email.trim()}`,
+      formContato.cidade.trim() && `Cidade/UF: ${formContato.cidade.trim()}`,
+      formContato.categoria && `Peça de interesse: ${formContato.categoria}`,
+      formContato.tamanho.trim() && `Tamanho / Numeração: ${formContato.tamanho.trim()}`,
+      `Assunto: ${formContato.assunto}`,
+      formContato.mensagem.trim() && `Mensagem: ${formContato.mensagem.trim()}`
+    ]
+      .filter(Boolean)
+      .join('\n')
 
     window.open(linkWhatsApp(resumo), '_blank', 'noopener,noreferrer')
-    setMensagem('Abrindo o WhatsApp com a sua mensagem preenchida!')
+    setStatusEnvio('Abrindo o WhatsApp com todos os seus dados e preferências preenchidos!')
   }
 
   return (
@@ -30,37 +42,38 @@ function Contato() {
           <span className="selo-institucional">RANCH 22 COUNTRY STORE</span>
           <h1>Fale Conosco</h1>
           <p>
-            Tire dúvidas sobre tamanhos, numeração de calçados, pedidos ou trocas diretamente com a nossa equipe.
+            Atendimento próximo, rápido e sem robôs. Tire dúvidas sobre peças, numeração de botas, tamanhos
+            de roupas, entregas ou trocas diretamente com a nossa equipe.
           </p>
         </header>
 
         <section className="bloco-conteudo-historia">
-          <h2>Atendimento direto e sem burocracia</h2>
+          <h2>Estamos aqui para ajudar você a escolher certo</h2>
           <p>
-            Na Ranch 22, você conversa diretamente com pessoas que conhecem cada peça do catálogo. Seja
-            para confirmar a medida de uma camisa, consultar a disponibilidade de uma numeração específica
-            de bota, acompanhar uma entrega ou solicitar uma troca, nosso time está pronto para responder
-            com agilidade e clareza.
+            Na <strong>Ranch 22 Country Store</strong>, acreditamos que um bom atendimento faz toda a
+            diferença na hora de comprar moda country pela internet. Seja para confirmar as medidas exatas de
+            uma camisa xadrez, verificar a forma de uma bota texana, consultar prazos para a sua região ou
+            solicitar uma troca, nossa equipe atende cada mensagem de forma individualizada.
           </p>
           <p>
-            Para tornar o atendimento ainda mais rápido, você pode preencher o formulário ao lado — ele
-            organiza todas as informações automaticamente e abre a conversa pronta no nosso WhatsApp — ou
-            utilizar qualquer um dos canais listados abaixo.
+            Você pode preencher o formulário completo abaixo — informando inclusive qual tipo de roupa ou
+            calçado procura e o seu tamanho — para iniciar o atendimento já pronto no nosso WhatsApp, ou usar
+            diretamente os nossos canais oficiais.
           </p>
         </section>
 
         <div className="grid-contato">
           <section className="bloco-conteudo-historia">
-            <h2>Canais de atendimento</h2>
+            <h2>Canais oficiais de atendimento</h2>
             <p>
-              Escolha o canal de sua preferência. Todas as mensagens recebidas fora do horário comercial são
-              respondidas logo no início do próximo dia útil.
+              Respondemos todas as solicitações em ordem de chegada durante o horário comercial. Mensagens
+              enviadas à noite ou aos domingos são respondidas logo nas primeiras horas do próximo dia útil.
             </p>
 
             <div className="canal-item">
               <div className="canal-icone" aria-hidden="true"><FaWhatsapp /></div>
               <div>
-                <strong>WhatsApp da Loja</strong>
+                <strong>WhatsApp Principal</strong>
                 <a href={linkWhatsApp('Olá! Gostaria de falar com o atendimento da Ranch 22.')} target="_blank" rel="noopener noreferrer">
                   (34) 99999-8888
                 </a>
@@ -70,7 +83,7 @@ function Contato() {
             <div className="canal-item">
               <div className="canal-icone" aria-hidden="true"><FaEnvelope /></div>
               <div>
-                <strong>E-mail de Suporte</strong>
+                <strong>E-mail de Suporte & Pós-Venda</strong>
                 <a href="mailto:contato@ranch22.com.br">contato@ranch22.com.br</a>
               </div>
             </div>
@@ -78,16 +91,24 @@ function Contato() {
             <div className="canal-item">
               <div className="canal-icone" aria-hidden="true"><FaClock /></div>
               <div>
-                <strong>Horário de funcionamento</strong>
-                <span>Segunda a Sexta: 08h às 18h • Sábado: 09h às 13h</span>
+                <strong>Horário de Funcionamento</strong>
+                <span>Segunda a Sexta: 08h às 18h • Sábado: 08h às 13h</span>
               </div>
             </div>
 
             <div className="canal-item">
               <div className="canal-icone" aria-hidden="true"><FaMapMarkerAlt /></div>
               <div>
-                <strong>Abrangência de entrega</strong>
-                <span>Loja online com envio grátis para todos os estados do Brasil</span>
+                <strong>Origem e Abrangência</strong>
+                <span>Triângulo Mineiro (MG) • Envios com frete grátis para todo o Brasil</span>
+              </div>
+            </div>
+
+            <div className="canal-item">
+              <div className="canal-icone" aria-hidden="true"><FaTruck /></div>
+              <div>
+                <strong>Prazos de Resposta e Despacho</strong>
+                <span>Retorno no WhatsApp em minutos durante o expediente • Despacho em até 1 dia útil</span>
               </div>
             </div>
 
@@ -97,88 +118,161 @@ function Contato() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              <FaWhatsapp aria-hidden="true" /> Iniciar conversa no WhatsApp
+              <FaWhatsapp aria-hidden="true" /> Iniciar conversa rápida no WhatsApp
             </a>
           </section>
 
-          <section className="formulario-contato-card">
-            <h2>Envie sua mensagem</h2>
-            <p>
-              Preencha os campos abaixo com os detalhes da sua dúvida. Ao enviar, seu WhatsApp será aberto
-              com a mensagem já formatada para nossa equipe.
-            </p>
-            <form onSubmit={enviarContato} onChange={() => setMensagem('')}>
-              <div className="campo-institucional">
-                <label htmlFor="contato-nome">Nome completo *</label>
+          <section className="form-contato-card">
+            <h3>Envie uma Mensagem</h3>
+            <p>Preencha os campos abaixo para iniciar um atendimento completo no WhatsApp</p>
+
+            <form onSubmit={enviarContato} onChange={() => setStatusEnvio('')}>
+              <div className="campo-grupo">
+                <label htmlFor="contato-nome">Nome Completo *</label>
                 <input
                   id="contato-nome"
-                  name="nome"
-                  autoComplete="name"
-                  placeholder="Ex: João Silva"
-                  value={nome}
-                  onChange={e => setNome(e.target.value)}
+                  type="text"
                   required
-                  maxLength={100}
+                  placeholder="Ex: João Pedro Ferreira"
+                  value={formContato.nome}
+                  onChange={e => setFormContato({ ...formContato, nome: e.target.value })}
                 />
               </div>
-              <div className="campo-institucional">
-                <label htmlFor="contato-email">E-mail *</label>
-                <input
-                  id="contato-email"
-                  name="email"
-                  type="email"
-                  autoComplete="email"
-                  placeholder="seu@email.com"
-                  value={email}
-                  onChange={e => setEmail(e.target.value)}
-                  required
-                  maxLength={254}
-                />
+
+              <div className="campo-duplo">
+                <div className="campo-grupo">
+                  <label htmlFor="contato-whatsapp">WhatsApp com DDD *</label>
+                  <input
+                    id="contato-whatsapp"
+                    type="tel"
+                    required
+                    placeholder="(34) 99999-9999"
+                    value={formContato.whatsapp}
+                    onChange={e => setFormContato({ ...formContato, whatsapp: e.target.value })}
+                  />
+                </div>
+
+                <div className="campo-grupo">
+                  <label htmlFor="contato-email">E-mail</label>
+                  <input
+                    id="contato-email"
+                    type="email"
+                    placeholder="seu@email.com"
+                    value={formContato.email}
+                    onChange={e => setFormContato({ ...formContato, email: e.target.value })}
+                  />
+                </div>
               </div>
-              <div className="campo-institucional">
-                <label htmlFor="contato-assunto">Assunto *</label>
-                <select
-                  id="contato-assunto"
-                  name="assunto"
-                  value={assunto}
-                  onChange={e => setAssunto(e.target.value)}
-                  required
-                >
-                  <option value="" disabled>Selecione um assunto</option>
-                  <option value="Dúvida sobre produtos">Dúvida sobre produtos</option>
-                  <option value="Tamanhos e numeração">Tamanhos e numeração</option>
-                  <option value="Trocas e devoluções">Trocas e devoluções</option>
-                  <option value="Outros assuntos">Outros assuntos</option>
-                </select>
+
+              <div className="campo-duplo">
+                <div className="campo-grupo">
+                  <label htmlFor="contato-cidade">Cidade / Estado</label>
+                  <input
+                    id="contato-cidade"
+                    type="text"
+                    placeholder="Ex: Uberlândia - MG"
+                    value={formContato.cidade}
+                    onChange={e => setFormContato({ ...formContato, cidade: e.target.value })}
+                  />
+                </div>
+
+                <div className="campo-grupo">
+                  <label htmlFor="contato-assunto">Assunto</label>
+                  <select
+                    id="contato-assunto"
+                    value={formContato.assunto}
+                    onChange={e => setFormContato({ ...formContato, assunto: e.target.value })}
+                  >
+                    <option value="Dúvida sobre produtos">Dúvida sobre produtos</option>
+                    <option value="Tamanho e medidas">Tamanho e medidas</option>
+                    <option value="Consultoria de look country">Consultoria de look country</option>
+                    <option value="Trocas e devoluções">Trocas e devoluções</option>
+                    <option value="Outros assuntos">Outros assuntos</option>
+                  </select>
+                </div>
               </div>
-              <div className="campo-institucional">
-                <label htmlFor="contato-mensagem">Mensagem *</label>
+
+              <div className="campo-duplo">
+                <div className="campo-grupo">
+                  <label htmlFor="contato-categoria">Roupa ou Peça de Interesse</label>
+                  <select
+                    id="contato-categoria"
+                    value={formContato.categoria}
+                    onChange={e => setFormContato({ ...formContato, categoria: e.target.value })}
+                  >
+                    <option value="">Selecione (opcional)</option>
+                    <option value="Camisas Masculinas / Femininas">Camisas</option>
+                    <option value="Botas Texanas / Botinas">Botas</option>
+                    <option value="Calçados Casuais">Calçados</option>
+                    <option value="Jaquetas Jeans / Lona">Jaquetas</option>
+                    <option value="Calças Jeans / Sarja">Calças</option>
+                    <option value="Chapéus de Feltro / Palha">Chapéus</option>
+                    <option value="Cintos, Fivelas e Acessórios">Acessórios</option>
+                    <option value="Bolsas, Canecas e Outros">Outros</option>
+                  </select>
+                </div>
+
+                <div className="campo-grupo">
+                  <label htmlFor="contato-tamanho">Tamanho ou Numeração</label>
+                  <input
+                    id="contato-tamanho"
+                    type="text"
+                    placeholder="Ex: M, G, 40 ou 42"
+                    value={formContato.tamanho}
+                    onChange={e => setFormContato({ ...formContato, tamanho: e.target.value })}
+                  />
+                </div>
+              </div>
+
+              <div className="campo-grupo">
+                <label htmlFor="contato-mensagem">Sua Mensagem *</label>
                 <textarea
                   id="contato-mensagem"
-                  name="mensagem"
-                  rows={5}
-                  placeholder="Informe o nome da peça, tamanho desejado ou descreva como podemos ajudar..."
-                  value={textoMensagem}
-                  onChange={e => setTextoMensagem(e.target.value)}
+                  rows="4"
                   required
-                  maxLength={2000}
+                  placeholder="Conte qual produto chamou sua atenção, suas medidas ou como podemos ajudar..."
+                  value={formContato.mensagem}
+                  onChange={e => setFormContato({ ...formContato, mensagem: e.target.value })}
                 />
               </div>
-              <button className="btn-institucional-acao" type="submit">
-                <FaWhatsapp aria-hidden="true" /> Enviar pelo WhatsApp
+
+              <button type="submit" className="btn-enviar-contato">
+                <FaWhatsapp /> Continuar no WhatsApp
               </button>
-              <p className="mensagem-contato" role="status">{mensagem}</p>
+
+              {statusEnvio && (
+                <p className="mensagem-contato" role="status">{statusEnvio}</p>
+              )}
             </form>
           </section>
         </div>
 
-        <section className="bloco-conteudo-historia" style={{ marginTop: '24px' }}>
-          <h2>Perguntas frequentes antes do contato</h2>
-          <ul className="lista-institucional">
-            <li><strong>Como finalizo minha compra?</strong> Adicione as peças desejadas com o tamanho ou numeração escolhida ao carrinho e clique em <em>Finalizar pelo WhatsApp</em> para combinar o pagamento e o envio com frete grátis.</li>
-            <li><strong>Posso tirar dúvidas sobre medidas antes de comprar?</strong> Sim! Basta informar o nome do produto e sua altura/peso ou número habitual de calçado que enviamos a recomendação ideal.</li>
-            <li><strong>Qual o prazo para retorno por e-mail?</strong> Mensagens enviadas para <code>contato@ranch22.com.br</code> são respondidas em até 1 dia útil.</li>
-          </ul>
+        <section className="bloco-conteudo-historia" style={{ marginTop: '28px' }}>
+          <h2>Perguntas frequentes antes de entrar em contato</h2>
+          <div className="faq-lista">
+            <article className="faq-item">
+              <h3>Como funciona a finalização de compra na Ranch 22?</h3>
+              <p>
+                Você escolhe as peças, seleciona o tamanho (para roupas) ou a numeração (para botas e calçados),
+                adiciona ao carrinho e clica em <strong>Finalizar pelo WhatsApp</strong>. O resumo completo vai
+                pronto para nossa equipe confirmar o pagamento (Pix ou cartão) e liberar o envio com frete grátis.
+              </p>
+            </article>
+            <article className="faq-item">
+              <h3>Vocês enviam fotos ou medidas reais da peça antes do pagamento?</h3>
+              <p>
+                Sim! Caso tenha qualquer dúvida sobre tonalidade do couro, largura do cano da bota, barra da
+                calça ou comprimento da manga, basta solicitar pelo formulário acima ou direto no WhatsApp.
+              </p>
+            </article>
+            <article className="faq-item">
+              <h3>Qual é o prazo de retorno por e-mail?</h3>
+              <p>
+                <FaShieldAlt aria-hidden="true" /> Mensagens enviadas para <code>contato@ranch22.com.br</code> são
+                respondidas em até 1 dia útil, mas se precisar de resposta imediata recomendamos o WhatsApp.
+              </p>
+            </article>
+          </div>
         </section>
       </div>
     </main>

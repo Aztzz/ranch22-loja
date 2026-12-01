@@ -1,5 +1,14 @@
 import { Link } from 'react-router-dom'
-import { FaAward, FaHandshake, FaHorseHead, FaShieldAlt, FaTruck, FaWhatsapp } from 'react-icons/fa'
+import {
+  FaAward,
+  FaCompass,
+  FaHandshake,
+  FaHeart,
+  FaHorseHead,
+  FaShieldAlt,
+  FaTruck,
+  FaWhatsapp
+} from 'react-icons/fa'
 import { linkWhatsApp } from '../utils/whatsapp'
 import './Institucional.css'
 
@@ -9,107 +18,166 @@ function Sobre() {
       <div className="container-institucional">
         <header className="cabecalho-institucional">
           <span className="selo-institucional">RANCH 22 COUNTRY STORE</span>
-          <h1>Sobre nós</h1>
+          <h1>Sobre a Ranch 22</h1>
           <p>
-            Tradição sertaneja, qualidade em cada costura e estilo autêntico do campo para a cidade.
+            Nossa história, nossos valores, por que existimos e o compromisso de levar a autêntica moda
+            country do campo para todo o Brasil.
           </p>
         </header>
 
         <section className="bloco-conteudo-historia">
-          <h2>Nossa história e propósito</h2>
+          <h2>Como tudo começou: a história da Ranch 22</h2>
           <p>
-            A <strong>Ranch 22 Country Store</strong> nasceu da paixão verdadeira pela cultura western, pelas
-            cavalgadas, pelos rodeios e pela rotina de quem valoriza peças resistentes, confortáveis e cheias
-            de personalidade. Desde o primeiro dia, nosso propósito foi construir uma loja onde o cliente
-            encontrasse em um único lugar o melhor da moda country masculina, feminina e acessórios, sem
-            abrir mão de um atendimento próximo e transparente.
+            A história da <strong>Ranch 22 Country Store</strong> começou em 2018, em uma pequena sala de
+            selaria e artigos campeiros no interior de Minas Gerais. Naquela época, nosso fundador, filho e
+            neto de produtores rurais, sentia na pele a dificuldade de encontrar roupas e botas que realmente
+            aguenta-sem o ritmo puxado da fazenda sem perder o corte elegante para ir a um rodeio, uma
+            exposição agropecuária ou um encontro com a família na cidade.
           </p>
           <p>
-            Sabemos que vestir o estilo country vai muito além de seguir uma tendência passageira. Trata-se de
-            carregar consigo a história do campo, o respeito pelo trabalho bem feito e o orgulho das raízes
-            sertanejas. Por isso, cada bota, camisa xadrez, calça jeans, jaqueta e chapéu que entra no nosso
-            catálogo passa por uma curadoria cuidadosa de materiais, modelagem e acabamento.
+            O nome <strong>Ranch 22</strong> nasceu em homenagem ao número da antiga porteira da propriedade
+            onde a família se reunia aos finais de semana após a lida com o gado. O que começou com poucas
+            prateleiras de botas texanas, chapéus de feltro e camisas xadrez de algodão encorpado logo ganhou
+            fama na região pela honestidade no atendimento e pela resistência das peças selecionadas.
           </p>
           <p>
-            Seja para enfrentar a lida diária na fazenda, marcar presença em festas de peão e exposições
-            agropecuárias ou compor um visual marcante na cidade, a Ranch 22 seleciona peças versáteis que
-            acompanham você por muitos anos com conforto e durabilidade.
+            Com o passar dos anos, amigos, peões, amazonas e apaixonados pelo estilo western passaram a
+            pedir envios para outras cidades e estados. Foi assim que a Ranch 22 deu o salto para o ambiente
+            digital, mantendo exatamente o mesmo jeito simples, próximo e respeitoso de atender que sempre
+            marcou o nosso balcão físico.
+          </p>
+        </section>
+
+        <section className="bloco-conteudo-historia">
+          <h2>Por que estamos aqui</h2>
+          <p>
+            Estamos aqui porque acreditamos que a cultura country merece muito mais do que produtos genéricos
+            e descartáveis. O estilo sertanejo e western carrega trabalho duro, respeito à terra, união em
+            família e orgulho das próprias raízes. Nossa missão diária é oferecer peças que honrem essa
+            identidade — roupas que não descosturam na primeira cavalgada, botas cujo couro se molda ao pé
+            com o tempo e acessórios que contam história.
+          </p>
+          <p>
+            Também estamos aqui para descomplicar a compra online de moda country. Sabemos que escolher o
+            tamanho certo de uma calça bootcut ou a numeração exata de uma bota texana gera dúvidas. Por isso,
+            colocamos pessoas reais do outro lado da tela para orientar você passo a passo, do primeiro
+            clique até a peça chegar na sua casa.
           </p>
         </section>
 
         <div className="pilares-cards">
           <section className="card-pilar">
             <div className="icone-card-inst" aria-hidden="true"><FaAward /></div>
-            <h2>Qualidade selecionada</h2>
+            <h2>O que nós prezamos</h2>
             <p>
-              Trabalhamos com couros bovinos legítimos, solados blaqueados, tecidos encorpados e costuras
-              triplas reforçadas para garantir resistência superior em qualquer terreno ou ocasião.
+              Prezamos pela verdade em cada descrição de produto, pelo respeito ao dinheiro do cliente e pela
+              qualidade real de couros bovinos legítimos, costuras triplas e tecidos de alta gramatura.
             </p>
           </section>
 
           <section className="card-pilar">
-            <div className="icone-card-inst" aria-hidden="true"><FaHorseHead /></div>
-            <h2>Essência country</h2>
+            <div className="icone-card-inst" aria-hidden="true"><FaHeart /></div>
+            <h2>No que acreditamos</h2>
             <p>
-              Peças clássicas e contemporâneas que respeitam a tradição western, com bordados exclusivos,
-              cortes pensados para o uso com botas e detalhes que valorizam o visual autêntico.
+              Acreditamos que uma peça bem-feita dura anos, acompanha memórias importantes e passa a fazer
+              parte da personalidade de quem a veste — seja no estribo, na arena ou no asfalto.
             </p>
           </section>
 
           <section className="card-pilar">
             <div className="icone-card-inst" aria-hidden="true"><FaHandshake /></div>
-            <h2>Atendimento próximo</h2>
+            <h2>Nosso jeito de atender</h2>
             <p>
-              Ajudamos você a escolher a numeração exata do calçado, o caimento ideal da camisa ou calça e a
-              combinar acessórios diretamente pelo nosso WhatsApp, com atenção real do início ao fim.
+              Acreditamos no aperto de mão firme, mesmo à distância. Aqui não existe atendimento robótico:
+              você fala direto com quem entende de numeração, modelagem e conservação country.
             </p>
           </section>
         </div>
 
         <section className="bloco-conteudo-historia">
-          <h2>Curadoria de materiais e fabricação</h2>
-          <p>
-            A durabilidade de uma peça country começa na escolha da matéria-prima. Nas nossas botas e cintos,
-            priorizamos couros tratados que se moldam naturalmente ao formato do pé e resistem ao atrito sem
-            perder a maciez. Nas camisas e jaquetas, buscamos fibras respiráveis de algodão e denim de alta
-            gramatura que oferecem proteção térmica sem limitar os movimentos.
-          </p>
-          <p>
-            Já nos chapéus de feltro e palha, o foco está na estrutura da copa, na firmeza da aba e no
-            conforto da carneira interna, garantindo proteção solar eficiente e excelente apresentação mesmo
-            após longas horas de uso.
-          </p>
+          <h2>Por que comprar com a Ranch 22?</h2>
+          <div className="pilares-cards-4" style={{ marginTop: '16px', marginBottom: 0 }}>
+            <div className="card-pilar">
+              <div className="icone-card-inst" aria-hidden="true"><FaHorseHead /></div>
+              <h3>Curadoria especializada</h3>
+              <p>Cada item do catálogo passa por inspeção de couro, solado, zíperes, botões e bordados.</p>
+            </div>
+            <div className="card-pilar">
+              <div className="icone-card-inst" aria-hidden="true"><FaTruck /></div>
+              <h3>Frete grátis para todo o país</h3>
+              <p>Todos os pedidos contam com envio gratuito e código de rastreamento do despacho à entrega.</p>
+            </div>
+            <div className="card-pilar">
+              <div className="icone-card-inst" aria-hidden="true"><FaShieldAlt /></div>
+              <h3>Primeira troca facilitada</h3>
+              <p>Não serviu? Você tem até 30 dias para solicitar a troca sem complicação e sem custo na 1ª vez.</p>
+            </div>
+            <div className="card-pilar">
+              <div className="icone-card-inst" aria-hidden="true"><FaCompass /></div>
+              <h3>Estilo versátil</h3>
+              <p>Peças desenhadas para transitar com naturalidade entre a fazenda, o rodeio e o dia a dia urbano.</p>
+            </div>
+          </div>
         </section>
 
-        <div className="grid-2-colunas">
-          <section className="bloco-conteudo-historia">
-            <h2>O que você encontra na Ranch 22</h2>
-            <ul className="lista-institucional">
-              <li><strong>Botas e calçados:</strong> modelos texanos, botinas para lida e calçados casuais com numeração completa do 34 ao 44.</li>
-              <li><strong>Roupas masculinas e femininas:</strong> camisas xadrez, camisas bordadas, jaquetas em lona e jeans, além de calças corte reto e flare.</li>
-              <li><strong>Chapéus e acessórios:</strong> chapéus de feltro e palha, cintos em couro legítimo, fivelas trabalhadas, bandanas, relógios e óculos.</li>
-              <li><strong>Linha rancho e viagem:</strong> bolsas estruturadas, mochilas utilitárias e canecas esmaltadas feitas para cavalgadas e acampamentos.</li>
-            </ul>
-          </section>
-
-          <section className="bloco-conteudo-historia">
-            <h2>Nosso compromisso com você</h2>
-            <ul className="lista-institucional">
-              <li><FaTruck aria-hidden="true" /> <strong>Frete grátis nacional:</strong> envio gratuito para todo o Brasil em todos os pedidos da loja, sem valor mínimo.</li>
-              <li><FaShieldAlt aria-hidden="true" /> <strong>Compra garantida:</strong> primeira troca de tamanho ou numeração facilitada em até 30 dias após o recebimento.</li>
-              <li><FaWhatsapp aria-hidden="true" /> <strong>Suporte humano e direto:</strong> atendimento ágil pelo WhatsApp para tirar dúvidas sobre medidas, estoque e prazos antes e depois da compra.</li>
-            </ul>
-          </section>
-        </div>
+        <section className="bloco-conteudo-historia">
+          <h2>Nossa trajetória até aqui</h2>
+          <div className="timeline-ranch">
+            <article className="timeline-item">
+              <span className="timeline-ano">2018</span>
+              <div>
+                <h3>As primeiras prateleiras na porteira 22</h3>
+                <p>
+                  Início das atividades com foco em botas artesanais de couro bovino, chapéus tradicionais e
+                  camisas xadrez para cavalgadas regionais.
+                </p>
+              </div>
+            </article>
+            <article className="timeline-item">
+              <span className="timeline-ano">2021</span>
+              <div>
+                <h3>Expansão da linha feminina e acessórios</h3>
+                <p>
+                  Chegada das coleções femininas com calças flare, camisas bordadas, bolsas em couro,
+                  cintos trabalhados e joias western.
+                </p>
+              </div>
+            </article>
+            <article className="timeline-item">
+              <span className="timeline-ano">2024</span>
+              <div>
+                <h3>Atendimento digital para todo o Brasil</h3>
+                <p>
+                  Consolidação da loja online com suporte consultivo pelo WhatsApp e envio para os 26 estados
+                  e Distrito Federal.
+                </p>
+              </div>
+            </article>
+            <article className="timeline-item">
+              <span className="timeline-ano">2026</span>
+              <div>
+                <h3>Catálogo completo Ranch 22 Country Store</h3>
+                <p>
+                  Mais de 160 itens selecionados entre vestuário masculino, feminino, calçados e linha
+                  rancho, com frete grátis e plataforma renovada.
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
 
         <div className="chamada-rodape">
-          <h2>Pronto para montar seu visual country?</h2>
-          <p>Explore nosso catálogo completo ou fale diretamente com a equipe Ranch 22.</p>
+          <h2>Venha fazer parte da família Ranch 22</h2>
+          <p>
+            Explore nossas coleções masculina, feminina e acessórios ou converse com a nossa equipe para
+            montar seu próximo visual country.
+          </p>
           <div className="acoes-chamada">
-            <Link className="btn-institucional-acao" to="/MASCULINO">Explorar catálogo</Link>
+            <Link className="btn-institucional-acao" to="/MASCULINO">Ver Catálogo Masculino</Link>
+            <Link className="btn-institucional-acao" to="/FEMININO">Ver Catálogo Feminino</Link>
             <a
               className="btn-institucional-acao btn-institucional-secundario"
-              href={linkWhatsApp('Olá! Gostaria de conhecer mais sobre os produtos da Ranch 22.')}
+              href={linkWhatsApp('Olá! Gostaria de conhecer mais sobre a história e os produtos da Ranch 22.')}
               target="_blank"
               rel="noopener noreferrer"
             >
