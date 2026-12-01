@@ -67,9 +67,9 @@ function CardProduto({
         type="button"
         className={`btn-card-comprar ${adicionado ? 'btn-adicionado' : ''}`}
         onClick={tratarAdicionar}
-        aria-label={escolherTamanho ? `Escolher tamanho de ${nomeExibicao}` : `Adicionar ${nomeExibicao} ao carrinho`}
+        aria-label={escolherTamanho ? `Ver mais sobre ${nomeExibicao}` : `Adicionar ${nomeExibicao} ao carrinho`}
       >
-        {escolherTamanho ? 'Escolher tamanho' : adicionado ? '✓ Adicionado ao Carrinho' : botão}
+        {escolherTamanho ? 'Ver mais' : adicionado ? '✓ Adicionado ao Carrinho' : botão}
       </button>
 
       {adicionado && (
