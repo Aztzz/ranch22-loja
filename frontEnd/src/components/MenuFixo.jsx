@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
-import { NavLink, useNavigate } from 'react-router-dom'
-import { FaSearch, FaUser, FaShoppingCart, FaTimes } from 'react-icons/fa'
+import { NavLink, useLocation, useNavigate } from 'react-router-dom'
+import { FaSearch, FaUser, FaShoppingCart, FaTimes, FaBars } from 'react-icons/fa'
 
 import Logo from '../assets/logo/texas.png'
 import Nav from './Nav'
@@ -20,9 +20,15 @@ function MenuFixo() {
   const [rolandoParaBaixo, setRolandoParaBaixo] = useState(false)
   const [ultimoScrollY, setUltimoScrollY] = useState(0)
   const [pesquisaAberta, setPesquisaAberta] = useState(false)
+  const [menuMobileAberto, setMenuMobileAberto] = useState(false)
   const [termoPesquisa, setTermoPesquisa] = useState('')
   const { totalItens } = useCarrinho()
   const navigate = useNavigate()
+  const localizacao = useLocation()
+
+  useEffect(() => {
+    setMenuMobileAberto(false)
+  }, [localizacao.pathname])
 
   useEffect(() => {
     const atualizar = () => setLogado(temUsuarioLogado())
@@ -65,11 +71,30 @@ function MenuFixo() {
     }
   }
 
+  useEffect(() => {
+    const fecharComEscape = (evento) => {
+      if (evento.key === 'Escape') setMenuMobileAberto(false)
+    }
+    window.addEventListener('keydown', fecharComEscape)
+    return () => window.removeEventListener('keydown', fecharComEscape)
+  }, [])
+
   return (
-    <header className={`topo ${rolandoParaBaixo ? 'escondido' : ''}`}>
-      <NavLink to="/" aria-label="Ranch 22 Início">
+    <header className={`topo ${rolandoParaBaixo ? 'escondido' : ''} ${menuMobileAberto ? 'menu-mobile-aberto' : ''}`}>
+      <NavLink to="/" aria-label="Ranch 22 Início" onClick={() => setMenuMobileAberto(false)}>
         <img src={Logo} alt="Ranch 22" />
       </NavLink>
+
+      <button
+        type="button"
+        className="botao-menu-mobile"
+        aria-label={menuMobileAberto ? 'Fechar menu' : 'Abrir menu'}
+        aria-expanded={menuMobileAberto}
+        aria-controls="menu-navegacao-principal"
+        onClick={() => setMenuMobileAberto(aberto => !aberto)}
+      >
+        {menuMobileAberto ? <FaTimes /> : <FaBars />}
+      </button>
 
       <Nav />
 

@@ -26,7 +26,7 @@ export default function Nav() {
   }, [fecharMenu])
 
   return (
-    <nav ref={nav} className="nav-catalogo" aria-label="Categorias da loja"
+    <nav id="menu-navegacao-principal" ref={nav} className="nav-catalogo" aria-label="Categorias da loja"
       onBlur={e => { if (!e.currentTarget.contains(e.relatedTarget)) fecharMenu() }}>
       <NavLink to="/" end className="link nav-titulo" onClick={() => fecharMenu()}>Início</NavLink>
       {departamentos.map((departamento, indice) => {

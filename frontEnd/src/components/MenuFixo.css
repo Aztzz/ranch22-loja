@@ -254,3 +254,136 @@
   .nav-titulo { font-size: 13px; letter-spacing: 0; }
 }
 .nav-grupo > a.nav-titulo { display: block; }
+
+.botao-menu-mobile {
+  display: none;
+}
+
+@media (max-width: 700px) {
+  .topo {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    grid-template-areas:
+      "marca menu icones"
+      "nav nav nav"
+      "pesquisa pesquisa pesquisa";
+    align-items: center;
+    justify-items: stretch;
+    gap: 0 10px;
+    min-height: 72px;
+    height: auto;
+  }
+
+  .topo > a:first-child {
+    grid-area: marca;
+    justify-self: start;
+  }
+
+  .topo > a:first-child img {
+    display: block;
+    width: 96px;
+    height: auto;
+  }
+
+  .botao-menu-mobile {
+    grid-area: menu;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    color: var(--branco);
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(209, 138, 50, 0.4);
+    border-radius: 6px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+  }
+
+  .botao-menu-mobile:hover,
+  .botao-menu-mobile:focus-visible {
+    color: var(--marrom-escuro);
+    background: var(--dourado);
+  }
+
+  .botao-menu-mobile:focus-visible {
+    outline: 2px solid var(--branco);
+    outline-offset: 2px;
+  }
+
+  .topo > .icones-header {
+    grid-area: icones;
+    justify-self: end;
+    margin: 0;
+    gap: 8px;
+  }
+
+  .topo .icones-header .icone-header-btn,
+  .topo .icones-header .icone-header-link {
+    width: 38px;
+    height: 38px;
+  }
+
+  .topo .nav-catalogo {
+    grid-area: nav;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    gap: 2px;
+    width: 100%;
+    max-height: 0;
+    margin: 0;
+    padding: 0 8px;
+    overflow: hidden;
+    opacity: 0;
+    visibility: hidden;
+    border-top: 1px solid transparent;
+    transition: max-height 0.35s ease, opacity 0.25s ease, padding 0.35s ease,
+      border-color 0.25s ease, visibility 0s linear 0.35s;
+  }
+
+  .topo.menu-mobile-aberto .nav-catalogo {
+    max-height: min(70vh, 520px);
+    margin-top: 10px;
+    padding: 8px;
+    overflow-y: auto;
+    opacity: 1;
+    visibility: visible;
+    border-top-color: rgba(209, 138, 50, 0.3);
+    transition: max-height 0.35s ease, opacity 0.25s ease, padding 0.35s ease,
+      border-color 0.25s ease, visibility 0s;
+  }
+
+  .topo .nav-catalogo > .link,
+  .topo .nav-catalogo .nav-grupo > .nav-titulo {
+    display: block;
+    width: 100%;
+    padding: 11px 8px;
+    text-align: left;
+  }
+
+  .topo .nav-catalogo .nav-grupo {
+    width: 100%;
+  }
+
+  /* No celular, deixa as categorias principais no hambúrguer e oculta a faixa de subcategorias. */
+  .topo .nav-submenu {
+    display: none;
+  }
+
+  .topo .container-pesquisa-header {
+    grid-area: pesquisa;
+    width: 100%;
+    margin-top: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .botao-menu-mobile,
+  .topo .nav-catalogo {
+    transition: none;
+  }
+}
