@@ -146,6 +146,21 @@
   border-radius: 6px;
 }
 
+.previews-imagens {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.btn-remover-imagem {
+  border: 1px solid #873e2f;
+  border-radius: 4px;
+  padding: 6px 9px;
+  color: #873e2f;
+  background: #fff;
+  cursor: pointer;
+}
+
 .preview-img {
   width: 60px;
   height: 60px;

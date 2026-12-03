@@ -30,8 +30,8 @@ function CadastrarProduto() {
   const [descricao, setDescricao] = useState('')
   const [categorias, setCategorias] = useState([])
   const [destaque, setDestaque] = useState(false)
-  const [imagem, setImagem] = useState('')
-  const [nomeArquivo, setNomeArquivo] = useState('')
+  const [imagens, setImagens] = useState([])
+  const [nomesArquivos, setNomesArquivos] = useState([])
   const [chaveArquivo, setChaveArquivo] = useState(0)
 
   const [produtos, setProdutos] = useState([])
@@ -90,22 +90,34 @@ function CadastrarProduto() {
     setDescricao('')
     setCategorias([])
     setDestaque(false)
-    setImagem('')
-    setNomeArquivo('')
+    setImagens([])
+    setNomesArquivos([])
     setChaveArquivo((atual) => atual + 1)
     setEditandoId(null)
   }
 
-  const selecionarImagem = (e) => {
-    const arquivo = e.target.files[0]
-    if (!arquivo) return
+  const selecionarImagens = async (e) => {
+    const arquivos = Array.from(e.target.files || [])
+    if (!arquivos.length) return
 
-    setNomeArquivo(arquivo.name)
-    const leitor = new FileReader()
-    leitor.onload = () => {
-      setImagem(leitor.result)
+    try {
+      const novasImagens = await Promise.all(arquivos.map((arquivo) => new Promise((resolve, reject) => {
+        const leitor = new FileReader()
+        leitor.onload = () => resolve(leitor.result)
+        leitor.onerror = () => reject(new Error(`Não foi possível ler ${arquivo.name}.`))
+        leitor.readAsDataURL(arquivo)
+      })))
+      setImagens((atuais) => [...atuais, ...novasImagens])
+      setNomesArquivos((atuais) => [...atuais, ...arquivos.map((arquivo) => arquivo.name)])
+      e.target.value = ''
+    } catch {
+      setMensagemErro('Não foi possível carregar uma das imagens selecionadas.')
     }
-    leitor.readAsDataURL(arquivo)
+  }
+
+  const removerImagem = (indice) => {
+    setImagens((atuais) => atuais.filter((_, i) => i !== indice))
+    setNomesArquivos((atuais) => atuais.filter((_, i) => i !== indice))
   }
 
   const iniciarEdicao = (produto) => {
@@ -116,7 +128,11 @@ function CadastrarProduto() {
     setPreco(produto.preco || '')
     setCategorias(categoriasProduto(produto))
     setDestaque(produto.destaque === true)
-    setImagem(produto.imagem || '')
+    const galeriaAtual = Array.isArray(produto.imagens) && produto.imagens.length
+      ? produto.imagens
+      : produto.imagem ? [produto.imagem] : []
+    setImagens(galeriaAtual)
+    setNomesArquivos([])
     setDescricao(produto.descricao || '')
     window.scrollTo({ top: 0, behavior: 'smooth' })
   }
@@ -131,7 +147,7 @@ function CadastrarProduto() {
     }
     setCarregando(true)
 
-    const payload = { nome, preco, descricao, categorias, imagem, destaque }
+    const payload = { nome, preco, descricao, categorias, imagem: imagens[0] || '', imagens, destaque }
 
     let url = API_PRODUTOS
     let method = 'POST'
@@ -287,21 +303,30 @@ function CadastrarProduto() {
           </label>
 
           <div className="campo-form">
-            <label htmlFor="imagem">Imagem do Produto</label>
+            <label htmlFor="imagem">Imagens do Produto</label>
             <input
               key={chaveArquivo}
               id="imagem"
               type="file"
               accept="image/*"
+              multiple
               className="input-arquivo-custom"
-              onChange={selecionarImagem}
+              onChange={selecionarImagens}
             />
-            {imagem && (
-              <div className="preview-container">
-                <img src={imagem} alt="Prévia do produto" className="preview-img" />
-                <span className="preview-nome">
-                  {nomeArquivo || 'Imagem selecionada'}
-                </span>
+            <small>Selecione várias fotos de uma vez. A primeira será a capa do produto.</small>
+            {imagens.length > 0 && (
+              <div className="previews-imagens">
+                {imagens.map((foto, indice) => (
+                  <div className="preview-container" key={`${indice}-${nomesArquivos[indice] || 'salva'}`}>
+                    <img src={foto} alt={`Prévia ${indice + 1} do produto`} className="preview-img" />
+                    <span className="preview-nome">
+                      {indice === 0 ? 'Capa · ' : ''}{nomesArquivos[indice] || `Imagem ${indice + 1}`}
+                    </span>
+                    <button type="button" className="btn-remover-imagem" onClick={() => removerImagem(indice)} aria-label={`Remover imagem ${indice + 1}`}>
+                      Remover
+                    </button>
+                  </div>
+                ))}
               </div>
             )}
           </div>

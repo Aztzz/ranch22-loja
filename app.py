@@ -190,6 +190,15 @@ def api_cadastrar_produto():
         return jsonify({'erro': 'Campos nome, preco e categoria são obrigatórios.'}), 400
 
     produtos = ler_produtos()
+    imagens = dados.get('imagens')
+    if not isinstance(imagens, list):
+        imagens = []
+    imagens = [str(item).strip() for item in imagens if str(item).strip()]
+    imagem = str(dados.get('imagem', '')).strip()
+    if imagem and not imagens:
+        imagens = [imagem]
+    if imagens:
+        imagem = imagens[0]
     novo_prod = {
         'id': gerar_proximo_id(produtos),
         'nome': nome,
@@ -197,7 +206,8 @@ def api_cadastrar_produto():
         'categoria': categorias[0],
         'categorias': categorias,
         'destaque': dados.get('destaque') is True,
-        'imagem': str(dados.get('imagem', '')).strip(),
+        'imagem': imagem,
+        'imagens': imagens,
         'descricao': str(dados.get('descricao', '')).strip()
     }
 
@@ -226,7 +236,14 @@ def api_atualizar_produto(produto_id):
             prod['categorias'] = categorias
             if 'destaque' in dados:
                 prod['destaque'] = dados['destaque'] is True
-            prod['imagem'] = str(dados.get('imagem', prod.get('imagem', ''))).strip()
+            imagens = dados.get('imagens')
+            if isinstance(imagens, list):
+                imagens = [str(item).strip() for item in imagens if str(item).strip()]
+                prod['imagens'] = imagens
+                prod['imagem'] = imagens[0] if imagens else ''
+            elif 'imagem' in dados:
+                prod['imagem'] = str(dados.get('imagem', '')).strip()
+                prod['imagens'] = [prod['imagem']] if prod['imagem'] else []
             prod['descricao'] = str(dados.get('descricao', prod.get('descricao', ''))).strip()
             produto_encontrado = prod
             break
