@@ -3,6 +3,7 @@ import { Routes, Route } from 'react-router-dom'
 import { CarrinhoProvider } from './context/CarrinhoContext.jsx'
 import MenuFixo from './components/MenuFixo'
 import Footer from './components/Footer'
+import VoltarAoTopo from './components/VoltarAoTopo'
 
 import Inicio from './pages/Inicio'
 import DetalheProduto from './pages/DetalheProduto'
@@ -71,6 +72,7 @@ function App() {
       </Routes>
 
       <Footer />
+      <VoltarAoTopo />
     </CarrinhoProvider>
   )
 }
