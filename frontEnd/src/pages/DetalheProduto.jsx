@@ -14,6 +14,14 @@ import { categoriasProduto, labelTamanhoProduto, tamanhosProduto, CATEGORIAS_LOJ
 import { converterPreco, formatarMoeda } from '../utils/moeda'
 import './DetalheProduto.css'
 
+function lerUsuarioLogado() {
+  try {
+    return Boolean(JSON.parse(localStorage.getItem('usuario_ranch22'))?.email)
+  } catch {
+    return false
+  }
+}
+
 const ROTAS_CATEGORIA = {
   botas: '/BOTAS',
   calcados: '/BOTAS',
@@ -36,8 +44,19 @@ export default function DetalheProduto() {
   const [adicionado, setAdicionado] = useState(false)
   const [copiado, setCopiado] = useState(false)
   const [imagemAtiva, setImagemAtiva] = useState(0)
+  const [logado, setLogado] = useState(lerUsuarioLogado)
   const { adicionarItem } = useCarrinho()
   const navegar = useNavigate()
+
+  useEffect(() => {
+    const atualizarLogin = () => setLogado(lerUsuarioLogado())
+    window.addEventListener('ranch22-auth-changed', atualizarLogin)
+    window.addEventListener('storage', atualizarLogin)
+    return () => {
+      window.removeEventListener('ranch22-auth-changed', atualizarLogin)
+      window.removeEventListener('storage', atualizarLogin)
+    }
+  }, [])
 
   useEffect(() => {
     const controller = new AbortController()
@@ -112,6 +131,10 @@ export default function DetalheProduto() {
     : []
 
   function adicionar(irParaCarrinho) {
+    if (!lerUsuarioLogado()) {
+      setLogado(false)
+      return
+    }
     if (faltaTamanho) {
       setErroTamanho(true)
       return
@@ -305,21 +328,29 @@ export default function DetalheProduto() {
           </div>
 
           <div className="compra-botoes">
-            <button
-              type="button"
-              className="btn-comprar-agora"
-              onClick={() => adicionar(true)}
-            >
-              Comprar agora
-            </button>
-            <button
-              type="button"
-              className="btn-adicionar-carrinho"
-              onClick={() => adicionar(false)}
-            >
-              <FaShoppingCart aria-hidden="true" />
-              <span>Adicionar ao carrinho</span>
-            </button>
+            {logado ? (
+              <>
+                <button
+                  type="button"
+                  className="btn-comprar-agora"
+                  onClick={() => adicionar(true)}
+                >
+                  Comprar agora
+                </button>
+                <button
+                  type="button"
+                  className="btn-adicionar-carrinho"
+                  onClick={() => adicionar(false)}
+                >
+                  <FaShoppingCart aria-hidden="true" />
+                  <span>Adicionar ao carrinho</span>
+                </button>
+              </>
+            ) : (
+              <Link to="/LOGIN" className="btn-comprar-agora link-login-compra">
+                Faça login para comprar
+              </Link>
+            )}
           </div>
 
           {adicionado && (
