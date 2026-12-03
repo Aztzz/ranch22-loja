@@ -12,7 +12,2111 @@
     ],
     "imagem": "/static/img/produtos/bota-dgo.jpg",
     "descricao": "Bota artesanal em couro bovino legítimo, solado blaqueado e conforto extremo para rodeios e lida."
-  }rodutos/vitrine/chapeus/chapeus-01.jpg",
+  },
+  {
+    "id": 2,
+    "nome": "Camisa Xadrez Azul & Grafite Ranch",
+    "destaque": true,
+    "preco": "R$ 189,90",
+    "categoria": "camisas",
+    "categorias": [
+      "camisas",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/camisas/camisas-01.webp",
+    "descricao": "Camisa Xadrez Azul & Grafite Ranch confeccionada em algodão respirável de alta gramatura, costura reforçada e caimento confortável para o dia a dia no campo ou na cidade."
+  },
+  {
+    "id": 3,
+    "nome": "Camiseta Casual Country Grafite",
+    "destaque": false,
+    "preco": "R$ 204,90",
+    "categoria": "camisas",
+    "categorias": [
+      "camisas",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/camisas/camisas-02.webp",
+    "descricao": "Camiseta Casual Country Grafite confeccionada em algodão respirável de alta gramatura, costura reforçada e caimento confortável para o dia a dia no campo ou na cidade."
+  },
+  {
+    "id": 4,
+    "nome": "Camisa Xadrez Flanelada Rodeio",
+    "destaque": false,
+    "preco": "R$ 219,90",
+    "categoria": "camisas",
+    "categorias": [
+      "camisas",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/camisas/camisas-03.webp",
+    "descricao": "Camisa Xadrez Flanelada Rodeio confeccionada em algodão respirável de alta gramatura, costura reforçada e caimento confortável para o dia a dia no campo ou na cidade."
+  },
+  {
+    "id": 5,
+    "nome": "Camisa Manga Curta Algodão Campo",
+    "destaque": false,
+    "preco": "R$ 234,90",
+    "categoria": "camisas",
+    "categorias": [
+      "camisas",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/camisas/camisas-04.webp",
+    "descricao": "Camisa Manga Curta Algodão Campo confeccionada em algodão respirável de alta gramatura, costura reforçada e caimento confortável para o dia a dia no campo ou na cidade."
+  },
+  {
+    "id": 6,
+    "nome": "Camisa Xadrez Clássica Fazenda",
+    "destaque": false,
+    "preco": "R$ 249,90",
+    "categoria": "camisas",
+    "categorias": [
+      "camisas",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/camisas/camisas-05.webp",
+    "descricao": "Camisa Xadrez Clássica Fazenda confeccionada em algodão respirável de alta gramatura, costura reforçada e caimento confortável para o dia a dia no campo ou na cidade."
+  },
+  {
+    "id": 7,
+    "nome": "Camisa Social Azul Índigo Western",
+    "destaque": false,
+    "preco": "R$ 264,90",
+    "categoria": "camisas",
+    "categorias": [
+      "camisas",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/221007.webp",
+    "descricao": "Camisa Social Azul Índigo Western confeccionada em algodão respirável de alta gramatura, costura reforçada e caimento confortável para o dia a dia no campo ou na cidade."
+  },
+  {
+    "id": 8,
+    "nome": "Camisa Xadrez Tradicional Montana",
+    "destaque": false,
+    "preco": "R$ 279,90",
+    "categoria": "camisas",
+    "categorias": [
+      "camisas",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/166103278.webp",
+    "descricao": "Camisa Xadrez Tradicional Montana confeccionada em algodão respirável de alta gramatura, costura reforçada e caimento confortável para o dia a dia no campo ou na cidade."
+  },
+  {
+    "id": 9,
+    "nome": "Camisa Western Retrô Bordada",
+    "destaque": false,
+    "preco": "R$ 294,90",
+    "categoria": "camisas",
+    "categorias": [
+      "camisas",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/7239293.webp",
+    "descricao": "Camisa Western Retrô Bordada confeccionada em algodão respirável de alta gramatura, costura reforçada e caimento confortável para o dia a dia no campo ou na cidade."
+  },
+  {
+    "id": 10,
+    "nome": "Camisa Xadrez Madras Lida",
+    "destaque": false,
+    "preco": "R$ 309,90",
+    "categoria": "camisas",
+    "categorias": [
+      "camisas",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/118273594.webp",
+    "descricao": "Camisa Xadrez Madras Lida confeccionada em algodão respirável de alta gramatura, costura reforçada e caimento confortável para o dia a dia no campo ou na cidade."
+  },
+  {
+    "id": 11,
+    "nome": "Camisa Cowboy Western Bordada",
+    "destaque": false,
+    "preco": "R$ 324,90",
+    "categoria": "camisas",
+    "categorias": [
+      "camisas",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/78595585.webp",
+    "descricao": "Camisa Cowboy Western Bordada confeccionada em algodão respirável de alta gramatura, costura reforçada e caimento confortável para o dia a dia no campo ou na cidade."
+  },
+  {
+    "id": 12,
+    "nome": "Camisa Cowgirl Vermelha Bordada",
+    "destaque": true,
+    "preco": "R$ 179,90",
+    "categoria": "camisas",
+    "categorias": [
+      "camisas",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/78595584.webp",
+    "descricao": "Camisa Cowgirl Vermelha Bordada com modelagem acinturada, tecido leve e toque macio, ideal para compor looks country autênticos."
+  },
+  {
+    "id": 13,
+    "nome": "Camisa Western Feminina Florais",
+    "destaque": false,
+    "preco": "R$ 193,90",
+    "categoria": "camisas",
+    "categorias": [
+      "camisas",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/78595583.webp",
+    "descricao": "Camisa Western Feminina Florais com modelagem acinturada, tecido leve e toque macio, ideal para compor looks country autênticos."
+  },
+  {
+    "id": 14,
+    "nome": "Camisa Caqui Safari Ranch",
+    "destaque": false,
+    "preco": "R$ 207,90",
+    "categoria": "camisas",
+    "categorias": [
+      "camisas",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/158723042.webp",
+    "descricao": "Camisa Caqui Safari Ranch com modelagem acinturada, tecido leve e toque macio, ideal para compor looks country autênticos."
+  },
+  {
+    "id": 15,
+    "nome": "Bata Country Azul Celeste",
+    "destaque": false,
+    "preco": "R$ 221,90",
+    "categoria": "camisas",
+    "categorias": [
+      "camisas",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/camisas/camisas-06.webp",
+    "descricao": "Bata Country Azul Celeste com modelagem acinturada, tecido leve e toque macio, ideal para compor looks country autênticos."
+  },
+  {
+    "id": 16,
+    "nome": "Blusa Verão Estampada Fazenda",
+    "destaque": false,
+    "preco": "R$ 235,90",
+    "categoria": "camisas",
+    "categorias": [
+      "camisas",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/camisas/camisas-07.webp",
+    "descricao": "Blusa Verão Estampada Fazenda com modelagem acinturada, tecido leve e toque macio, ideal para compor looks country autênticos."
+  },
+  {
+    "id": 17,
+    "nome": "Camisa Leve Cinza Mescla",
+    "destaque": false,
+    "preco": "R$ 249,90",
+    "categoria": "camisas",
+    "categorias": [
+      "camisas",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/camisas/camisas-08.webp",
+    "descricao": "Camisa Leve Cinza Mescla com modelagem acinturada, tecido leve e toque macio, ideal para compor looks country autênticos."
+  },
+  {
+    "id": 18,
+    "nome": "Bata Curta Estampa Campo",
+    "destaque": false,
+    "preco": "R$ 263,90",
+    "categoria": "camisas",
+    "categorias": [
+      "camisas",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/camisas/camisas-09.webp",
+    "descricao": "Bata Curta Estampa Campo com modelagem acinturada, tecido leve e toque macio, ideal para compor looks country autênticos."
+  },
+  {
+    "id": 19,
+    "nome": "Camisa Xadrez Tartan Feminina",
+    "destaque": false,
+    "preco": "R$ 277,90",
+    "categoria": "camisas",
+    "categorias": [
+      "camisas",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/camisas/camisas-10.webp",
+    "descricao": "Camisa Xadrez Tartan Feminina com modelagem acinturada, tecido leve e toque macio, ideal para compor looks country autênticos."
+  },
+  {
+    "id": 20,
+    "nome": "Camisa Xadrez Azul Feminina",
+    "destaque": false,
+    "preco": "R$ 291,90",
+    "categoria": "camisas",
+    "categorias": [
+      "camisas",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/camisas/camisas-01.webp",
+    "descricao": "Camisa Xadrez Azul Feminina com modelagem acinturada, tecido leve e toque macio, ideal para compor looks country autênticos."
+  },
+  {
+    "id": 21,
+    "nome": "Camisa Flanelada Xadrez Feminina",
+    "destaque": false,
+    "preco": "R$ 305,90",
+    "categoria": "camisas",
+    "categorias": [
+      "camisas",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/camisas/camisas-03.webp",
+    "descricao": "Camisa Flanelada Xadrez Feminina com modelagem acinturada, tecido leve e toque macio, ideal para compor looks country autênticos."
+  },
+  {
+    "id": 22,
+    "nome": "Bota Texana Castanho Clássica",
+    "destaque": false,
+    "preco": "R$ 680,00",
+    "categoria": "botas",
+    "categorias": [
+      "botas",
+      "masculino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/120357592.webp",
+    "descricao": "Bota Texana Castanho Clássica produzida em couro selecionado, forração interna macia e solado resistente de alta durabilidade."
+  },
+  {
+    "id": 23,
+    "nome": "Bota Western Couro Bege",
+    "destaque": false,
+    "preco": "R$ 705,00",
+    "categoria": "botas",
+    "categorias": [
+      "botas",
+      "masculino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/120360619.webp",
+    "descricao": "Bota Western Couro Bege produzida em couro selecionado, forração interna macia e solado resistente de alta durabilidade."
+  },
+  {
+    "id": 24,
+    "nome": "Bota Country Grafite Fosco",
+    "destaque": false,
+    "preco": "R$ 730,00",
+    "categoria": "botas",
+    "categorias": [
+      "botas",
+      "masculino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/120359168.webp",
+    "descricao": "Bota Country Grafite Fosco produzida em couro selecionado, forração interna macia e solado resistente de alta durabilidade."
+  },
+  {
+    "id": 25,
+    "nome": "Bota Texana Preta Rodeio",
+    "destaque": false,
+    "preco": "R$ 755,00",
+    "categoria": "botas",
+    "categorias": [
+      "botas",
+      "masculino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/120359166.webp",
+    "descricao": "Bota Texana Preta Rodeio produzida em couro selecionado, forração interna macia e solado resistente de alta durabilidade."
+  },
+  {
+    "id": 26,
+    "nome": "Bota Couro Azul Marinho Ranch",
+    "destaque": false,
+    "preco": "R$ 780,00",
+    "categoria": "botas",
+    "categorias": [
+      "botas",
+      "masculino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/120360610.webp",
+    "descricao": "Bota Couro Azul Marinho Ranch produzida em couro selecionado, forração interna macia e solado resistente de alta durabilidade."
+  },
+  {
+    "id": 27,
+    "nome": "Bota Texana Azul Turquesa",
+    "destaque": false,
+    "preco": "R$ 805,00",
+    "categoria": "botas",
+    "categorias": [
+      "botas",
+      "masculino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/120360611.webp",
+    "descricao": "Bota Texana Azul Turquesa produzida em couro selecionado, forração interna macia e solado resistente de alta durabilidade."
+  },
+  {
+    "id": 28,
+    "nome": "Bota Country Azul Royal",
+    "destaque": false,
+    "preco": "R$ 830,00",
+    "categoria": "botas",
+    "categorias": [
+      "botas",
+      "masculino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/120359167.webp",
+    "descricao": "Bota Country Azul Royal produzida em couro selecionado, forração interna macia e solado resistente de alta durabilidade."
+  },
+  {
+    "id": 29,
+    "nome": "Bota Texana Off-White",
+    "destaque": false,
+    "preco": "R$ 855,00",
+    "categoria": "botas",
+    "categorias": [
+      "botas",
+      "masculino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/120357571.webp",
+    "descricao": "Bota Texana Off-White produzida em couro selecionado, forração interna macia e solado resistente de alta durabilidade."
+  },
+  {
+    "id": 30,
+    "nome": "Bota Western Bico Fino Café",
+    "destaque": false,
+    "preco": "R$ 880,00",
+    "categoria": "botas",
+    "categorias": [
+      "botas",
+      "masculino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/120321757.webp",
+    "descricao": "Bota Western Bico Fino Café produzida em couro selecionado, forração interna macia e solado resistente de alta durabilidade."
+  },
+  {
+    "id": 31,
+    "nome": "Bota Cowgirl Rosa Bordada",
+    "destaque": true,
+    "preco": "R$ 640,00",
+    "categoria": "botas",
+    "categorias": [
+      "botas",
+      "feminino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/120321769.webp",
+    "descricao": "Bota Cowgirl Rosa Bordada com acabamento artesanal, salto confortável e bordado western exclusivo."
+  },
+  {
+    "id": 32,
+    "nome": "Bota Feminina Branca Texana",
+    "destaque": false,
+    "preco": "R$ 662,00",
+    "categoria": "botas",
+    "categorias": [
+      "botas",
+      "feminino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/120357571.webp",
+    "descricao": "Bota Feminina Branca Texana com acabamento artesanal, salto confortável e bordado western exclusivo."
+  },
+  {
+    "id": 33,
+    "nome": "Bota Western Bege Feminina",
+    "destaque": false,
+    "preco": "R$ 684,00",
+    "categoria": "botas",
+    "categorias": [
+      "botas",
+      "feminino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/120360619.webp",
+    "descricao": "Bota Western Bege Feminina com acabamento artesanal, salto confortável e bordado western exclusivo."
+  },
+  {
+    "id": 34,
+    "nome": "Bota Feminina Castanho Pesponto",
+    "destaque": false,
+    "preco": "R$ 706,00",
+    "categoria": "botas",
+    "categorias": [
+      "botas",
+      "feminino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/120357592.webp",
+    "descricao": "Bota Feminina Castanho Pesponto com acabamento artesanal, salto confortável e bordado western exclusivo."
+  },
+  {
+    "id": 35,
+    "nome": "Bota Texana Azul Claro Feminina",
+    "destaque": false,
+    "preco": "R$ 728,00",
+    "categoria": "botas",
+    "categorias": [
+      "botas",
+      "feminino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/120360611.webp",
+    "descricao": "Bota Texana Azul Claro Feminina com acabamento artesanal, salto confortável e bordado western exclusivo."
+  },
+  {
+    "id": 36,
+    "nome": "Bota Country Azul Jeans Feminina",
+    "destaque": false,
+    "preco": "R$ 750,00",
+    "categoria": "botas",
+    "categorias": [
+      "botas",
+      "feminino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/120359167.webp",
+    "descricao": "Bota Country Azul Jeans Feminina com acabamento artesanal, salto confortável e bordado western exclusivo."
+  },
+  {
+    "id": 37,
+    "nome": "Bota Feminina Cinza Estonada",
+    "destaque": false,
+    "preco": "R$ 772,00",
+    "categoria": "botas",
+    "categorias": [
+      "botas",
+      "feminino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/120359168.webp",
+    "descricao": "Bota Feminina Cinza Estonada com acabamento artesanal, salto confortável e bordado western exclusivo."
+  },
+  {
+    "id": 38,
+    "nome": "Bota Texana Feminina Caramelo",
+    "destaque": false,
+    "preco": "R$ 794,00",
+    "categoria": "botas",
+    "categorias": [
+      "botas",
+      "feminino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/120321757.webp",
+    "descricao": "Bota Texana Feminina Caramelo com acabamento artesanal, salto confortável e bordado western exclusivo."
+  },
+  {
+    "id": 39,
+    "nome": "Bota Country Azul Escuro Feminina",
+    "destaque": false,
+    "preco": "R$ 816,00",
+    "categoria": "botas",
+    "categorias": [
+      "botas",
+      "feminino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/120360610.webp",
+    "descricao": "Bota Country Azul Escuro Feminina com acabamento artesanal, salto confortável e bordado western exclusivo."
+  },
+  {
+    "id": 40,
+    "nome": "Bota Texana Preta Feminina",
+    "destaque": false,
+    "preco": "R$ 838,00",
+    "categoria": "botas",
+    "categorias": [
+      "botas",
+      "feminino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/120359166.webp",
+    "descricao": "Bota Texana Preta Feminina com acabamento artesanal, salto confortável e bordado western exclusivo."
+  },
+  {
+    "id": 41,
+    "nome": "Botina Cano Alto Vermelha & Preta",
+    "destaque": false,
+    "preco": "R$ 299,90",
+    "categoria": "calcados",
+    "categorias": [
+      "calcados",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/calcados/calcados-01.webp",
+    "descricao": "Botina Cano Alto Vermelha & Preta com palmilha anatômica, solado antiderrapante e ótimo ajuste para uso prolongado."
+  },
+  {
+    "id": 42,
+    "nome": "Calçado Esportivo Campo Preto",
+    "destaque": false,
+    "preco": "R$ 319,90",
+    "categoria": "calcados",
+    "categorias": [
+      "calcados",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/calcados/calcados-02.webp",
+    "descricao": "Calçado Esportivo Campo Preto com palmilha anatômica, solado antiderrapante e ótimo ajuste para uso prolongado."
+  },
+  {
+    "id": 43,
+    "nome": "Tênis Casual Urbano Ranch",
+    "destaque": false,
+    "preco": "R$ 339,90",
+    "categoria": "calcados",
+    "categorias": [
+      "calcados",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/calcados/calcados-03.webp",
+    "descricao": "Tênis Casual Urbano Ranch com palmilha anatômica, solado antiderrapante e ótimo ajuste para uso prolongado."
+  },
+  {
+    "id": 44,
+    "nome": "Tênis Off-White & Vermelho",
+    "destaque": false,
+    "preco": "R$ 359,90",
+    "categoria": "calcados",
+    "categorias": [
+      "calcados",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/calcados/calcados-04.webp",
+    "descricao": "Tênis Off-White & Vermelho com palmilha anatômica, solado antiderrapante e ótimo ajuste para uso prolongado."
+  },
+  {
+    "id": 45,
+    "nome": "Calçado Casual Conforto",
+    "destaque": false,
+    "preco": "R$ 379,90",
+    "categoria": "calcados",
+    "categorias": [
+      "calcados",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/calcados/calcados-05.webp",
+    "descricao": "Calçado Casual Conforto com palmilha anatômica, solado antiderrapante e ótimo ajuste para uso prolongado."
+  },
+  {
+    "id": 46,
+    "nome": "Mocassim Bicolor Couro",
+    "destaque": false,
+    "preco": "R$ 399,90",
+    "categoria": "calcados",
+    "categorias": [
+      "calcados",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/calcados/calcados-06.webp",
+    "descricao": "Mocassim Bicolor Couro com palmilha anatômica, solado antiderrapante e ótimo ajuste para uso prolongado."
+  },
+  {
+    "id": 47,
+    "nome": "Sapato Social Clássico Preto",
+    "destaque": false,
+    "preco": "R$ 419,90",
+    "categoria": "calcados",
+    "categorias": [
+      "calcados",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/calcados/calcados-07.webp",
+    "descricao": "Sapato Social Clássico Preto com palmilha anatômica, solado antiderrapante e ótimo ajuste para uso prolongado."
+  },
+  {
+    "id": 48,
+    "nome": "Tênis Casual Dourado",
+    "destaque": false,
+    "preco": "R$ 439,90",
+    "categoria": "calcados",
+    "categorias": [
+      "calcados",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/calcados/calcados-08.webp",
+    "descricao": "Tênis Casual Dourado com palmilha anatômica, solado antiderrapante e ótimo ajuste para uso prolongado."
+  },
+  {
+    "id": 49,
+    "nome": "Tênis Cano Baixo Clássico",
+    "destaque": false,
+    "preco": "R$ 459,90",
+    "categoria": "calcados",
+    "categorias": [
+      "calcados",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/calcados/calcados-09.webp",
+    "descricao": "Tênis Cano Baixo Clássico com palmilha anatômica, solado antiderrapante e ótimo ajuste para uso prolongado."
+  },
+  {
+    "id": 50,
+    "nome": "Calçado Casual Vermelho",
+    "destaque": false,
+    "preco": "R$ 479,90",
+    "categoria": "calcados",
+    "categorias": [
+      "calcados",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/calcados/calcados-10.webp",
+    "descricao": "Calçado Casual Vermelho com palmilha anatômica, solado antiderrapante e ótimo ajuste para uso prolongado."
+  },
+  {
+    "id": 51,
+    "nome": "Sapatilha Conforto Bicolor",
+    "destaque": false,
+    "preco": "R$ 269,90",
+    "categoria": "calcados",
+    "categorias": [
+      "calcados",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/calcados/calcados-06.webp",
+    "descricao": "Sapatilha Conforto Bicolor desenvolvido para unir leveza, estabilidade e estilo no dia a dia."
+  },
+  {
+    "id": 52,
+    "nome": "Scarpin Clássico Preto",
+    "destaque": false,
+    "preco": "R$ 287,90",
+    "categoria": "calcados",
+    "categorias": [
+      "calcados",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/calcados/calcados-07.webp",
+    "descricao": "Scarpin Clássico Preto desenvolvido para unir leveza, estabilidade e estilo no dia a dia."
+  },
+  {
+    "id": 53,
+    "nome": "Calçado Feminino Dourado Festa",
+    "destaque": false,
+    "preco": "R$ 305,90",
+    "categoria": "calcados",
+    "categorias": [
+      "calcados",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/calcados/calcados-08.webp",
+    "descricao": "Calçado Feminino Dourado Festa desenvolvido para unir leveza, estabilidade e estilo no dia a dia."
+  },
+  {
+    "id": 54,
+    "nome": "Sapatilha Casual Pampi",
+    "destaque": false,
+    "preco": "R$ 323,90",
+    "categoria": "calcados",
+    "categorias": [
+      "calcados",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/calcados/calcados-09.webp",
+    "descricao": "Sapatilha Casual Pampi desenvolvido para unir leveza, estabilidade e estilo no dia a dia."
+  },
+  {
+    "id": 55,
+    "nome": "Calçado Feminino Vermelho",
+    "destaque": false,
+    "preco": "R$ 341,90",
+    "categoria": "calcados",
+    "categorias": [
+      "calcados",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/calcados/calcados-10.webp",
+    "descricao": "Calçado Feminino Vermelho desenvolvido para unir leveza, estabilidade e estilo no dia a dia."
+  },
+  {
+    "id": 56,
+    "nome": "Tênis Cano Alto Feminino",
+    "destaque": false,
+    "preco": "R$ 359,90",
+    "categoria": "calcados",
+    "categorias": [
+      "calcados",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/calcados/calcados-01.webp",
+    "descricao": "Tênis Cano Alto Feminino desenvolvido para unir leveza, estabilidade e estilo no dia a dia."
+  },
+  {
+    "id": 57,
+    "nome": "Calçado Esportivo Feminino",
+    "destaque": false,
+    "preco": "R$ 377,90",
+    "categoria": "calcados",
+    "categorias": [
+      "calcados",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/calcados/calcados-02.webp",
+    "descricao": "Calçado Esportivo Feminino desenvolvido para unir leveza, estabilidade e estilo no dia a dia."
+  },
+  {
+    "id": 58,
+    "nome": "Tênis Casual Feminino",
+    "destaque": false,
+    "preco": "R$ 395,90",
+    "categoria": "calcados",
+    "categorias": [
+      "calcados",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/calcados/calcados-03.webp",
+    "descricao": "Tênis Casual Feminino desenvolvido para unir leveza, estabilidade e estilo no dia a dia."
+  },
+  {
+    "id": 59,
+    "nome": "Tênis Off-White Feminino",
+    "destaque": false,
+    "preco": "R$ 413,90",
+    "categoria": "calcados",
+    "categorias": [
+      "calcados",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/calcados/calcados-04.webp",
+    "descricao": "Tênis Off-White Feminino desenvolvido para unir leveza, estabilidade e estilo no dia a dia."
+  },
+  {
+    "id": 60,
+    "nome": "Calçado Conforto Feminino",
+    "destaque": false,
+    "preco": "R$ 431,90",
+    "categoria": "calcados",
+    "categorias": [
+      "calcados",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/calcados/calcados-05.webp",
+    "descricao": "Calçado Conforto Feminino desenvolvido para unir leveza, estabilidade e estilo no dia a dia."
+  },
+  {
+    "id": 61,
+    "nome": "Jaqueta Ariat Softshell Country",
+    "destaque": true,
+    "preco": "R$ 450,00",
+    "categoria": "jaquetas",
+    "categorias": [
+      "jaquetas",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/jaqueta-ariat.png",
+    "descricao": "Jaqueta Ariat Softshell Country com tecido encorpado, bolsos frontais funcionais e excelente proteção térmica."
+  },
+  {
+    "id": 62,
+    "nome": "Jaqueta Jeans Estonada Selaria",
+    "destaque": false,
+    "preco": "R$ 495,00",
+    "categoria": "jaquetas",
+    "categorias": [
+      "jaquetas",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/72528019.webp",
+    "descricao": "Jaqueta Jeans Estonada Selaria com tecido encorpado, bolsos frontais funcionais e excelente proteção térmica."
+  },
+  {
+    "id": 63,
+    "nome": "Jaqueta Denim Clássica Azul",
+    "destaque": false,
+    "preco": "R$ 540,00",
+    "categoria": "jaquetas",
+    "categorias": [
+      "jaquetas",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/104519018.webp",
+    "descricao": "Jaqueta Denim Clássica Azul com tecido encorpado, bolsos frontais funcionais e excelente proteção térmica."
+  },
+  {
+    "id": 64,
+    "nome": "Jaqueta Field Militar Campo",
+    "destaque": false,
+    "preco": "R$ 585,00",
+    "categoria": "jaquetas",
+    "categorias": [
+      "jaquetas",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/113731056.webp",
+    "descricao": "Jaqueta Field Militar Campo com tecido encorpado, bolsos frontais funcionais e excelente proteção térmica."
+  },
+  {
+    "id": 65,
+    "nome": "Jaqueta Lona Impermeável Lida",
+    "destaque": false,
+    "preco": "R$ 630,00",
+    "categoria": "jaquetas",
+    "categorias": [
+      "jaquetas",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/39779925.webp",
+    "descricao": "Jaqueta Lona Impermeável Lida com tecido encorpado, bolsos frontais funcionais e excelente proteção térmica."
+  },
+  {
+    "id": 66,
+    "nome": "Jaqueta Jeans Vintage 80s",
+    "destaque": false,
+    "preco": "R$ 675,00",
+    "categoria": "jaquetas",
+    "categorias": [
+      "jaquetas",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/142946428.webp",
+    "descricao": "Jaqueta Jeans Vintage 80s com tecido encorpado, bolsos frontais funcionais e excelente proteção térmica."
+  },
+  {
+    "id": 67,
+    "nome": "Jaqueta Jeans Índigo Tradicional",
+    "destaque": false,
+    "preco": "R$ 720,00",
+    "categoria": "jaquetas",
+    "categorias": [
+      "jaquetas",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/135953332.webp",
+    "descricao": "Jaqueta Jeans Índigo Tradicional com tecido encorpado, bolsos frontais funcionais e excelente proteção térmica."
+  },
+  {
+    "id": 68,
+    "nome": "Jaqueta Cargo Verde Oliva",
+    "destaque": false,
+    "preco": "R$ 765,00",
+    "categoria": "jaquetas",
+    "categorias": [
+      "jaquetas",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/113731034.webp",
+    "descricao": "Jaqueta Cargo Verde Oliva com tecido encorpado, bolsos frontais funcionais e excelente proteção térmica."
+  },
+  {
+    "id": 69,
+    "nome": "Jaqueta Denim Escura Ranch",
+    "destaque": false,
+    "preco": "R$ 810,00",
+    "categoria": "jaquetas",
+    "categorias": [
+      "jaquetas",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/jaquetas/jaquetas-01.jpg",
+    "descricao": "Jaqueta Denim Escura Ranch com tecido encorpado, bolsos frontais funcionais e excelente proteção térmica."
+  },
+  {
+    "id": 70,
+    "nome": "Jaqueta Jeans Pesada Rodeio",
+    "destaque": false,
+    "preco": "R$ 855,00",
+    "categoria": "jaquetas",
+    "categorias": [
+      "jaquetas",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/jaquetas/jaquetas-02.jpg",
+    "descricao": "Jaqueta Jeans Pesada Rodeio com tecido encorpado, bolsos frontais funcionais e excelente proteção térmica."
+  },
+  {
+    "id": 71,
+    "nome": "Jaqueta Couro Bordô Feminina",
+    "destaque": false,
+    "preco": "R$ 420,00",
+    "categoria": "jaquetas",
+    "categorias": [
+      "jaquetas",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/57818151.webp",
+    "descricao": "Jaqueta Couro Bordô Feminina com corte moderno, acabamento refinado e resistência para noites frias no rodeio."
+  },
+  {
+    "id": 72,
+    "nome": "Jaqueta Jeans Feminina Clássica",
+    "destaque": false,
+    "preco": "R$ 455,00",
+    "categoria": "jaquetas",
+    "categorias": [
+      "jaquetas",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/104519018.webp",
+    "descricao": "Jaqueta Jeans Feminina Clássica com corte moderno, acabamento refinado e resistência para noites frias no rodeio."
+  },
+  {
+    "id": 73,
+    "nome": "Jaqueta Jeans Retrô Feminina",
+    "destaque": false,
+    "preco": "R$ 490,00",
+    "categoria": "jaquetas",
+    "categorias": [
+      "jaquetas",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/142946428.webp",
+    "descricao": "Jaqueta Jeans Retrô Feminina com corte moderno, acabamento refinado e resistência para noites frias no rodeio."
+  },
+  {
+    "id": 74,
+    "nome": "Jaqueta Denim Acinturada",
+    "destaque": false,
+    "preco": "R$ 525,00",
+    "categoria": "jaquetas",
+    "categorias": [
+      "jaquetas",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/135953332.webp",
+    "descricao": "Jaqueta Denim Acinturada com corte moderno, acabamento refinado e resistência para noites frias no rodeio."
+  },
+  {
+    "id": 75,
+    "nome": "Jaqueta Jeans Lavagem Média",
+    "destaque": false,
+    "preco": "R$ 560,00",
+    "categoria": "jaquetas",
+    "categorias": [
+      "jaquetas",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/72528019.webp",
+    "descricao": "Jaqueta Jeans Lavagem Média com corte moderno, acabamento refinado e resistência para noites frias no rodeio."
+  },
+  {
+    "id": 76,
+    "nome": "Jaqueta Parka Campo Feminina",
+    "destaque": false,
+    "preco": "R$ 595,00",
+    "categoria": "jaquetas",
+    "categorias": [
+      "jaquetas",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/113731056.webp",
+    "descricao": "Jaqueta Parka Campo Feminina com corte moderno, acabamento refinado e resistência para noites frias no rodeio."
+  },
+  {
+    "id": 77,
+    "nome": "Jaqueta Lona Bege Feminina",
+    "destaque": false,
+    "preco": "R$ 630,00",
+    "categoria": "jaquetas",
+    "categorias": [
+      "jaquetas",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/39779925.webp",
+    "descricao": "Jaqueta Lona Bege Feminina com corte moderno, acabamento refinado e resistência para noites frias no rodeio."
+  },
+  {
+    "id": 78,
+    "nome": "Jaqueta Militar Feminina",
+    "destaque": false,
+    "preco": "R$ 665,00",
+    "categoria": "jaquetas",
+    "categorias": [
+      "jaquetas",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/113731034.webp",
+    "descricao": "Jaqueta Militar Feminina com corte moderno, acabamento refinado e resistência para noites frias no rodeio."
+  },
+  {
+    "id": 79,
+    "nome": "Jaqueta Jeans Azul Escuro Feminina",
+    "destaque": false,
+    "preco": "R$ 700,00",
+    "categoria": "jaquetas",
+    "categorias": [
+      "jaquetas",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/jaquetas/jaquetas-01.jpg",
+    "descricao": "Jaqueta Jeans Azul Escuro Feminina com corte moderno, acabamento refinado e resistência para noites frias no rodeio."
+  },
+  {
+    "id": 80,
+    "nome": "Jaqueta Denim Country Feminina",
+    "destaque": false,
+    "preco": "R$ 735,00",
+    "categoria": "jaquetas",
+    "categorias": [
+      "jaquetas",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/jaquetas/jaquetas-02.jpg",
+    "descricao": "Jaqueta Denim Country Feminina com corte moderno, acabamento refinado e resistência para noites frias no rodeio."
+  },
+  {
+    "id": 81,
+    "nome": "Calça Jeans Tradicional Bootcut",
+    "destaque": false,
+    "preco": "R$ 249,90",
+    "categoria": "calcas",
+    "categorias": [
+      "calcas",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/10318621.webp",
+    "descricao": "Calça Jeans Tradicional Bootcut em denim resistente com costura tripla nas laterais e modelagem ideal para usar com bota."
+  },
+  {
+    "id": 82,
+    "nome": "Calça Jeans Índigo Bruto",
+    "destaque": false,
+    "preco": "R$ 264,90",
+    "categoria": "calcas",
+    "categorias": [
+      "calcas",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/59495809.webp",
+    "descricao": "Calça Jeans Índigo Bruto em denim resistente com costura tripla nas laterais e modelagem ideal para usar com bota."
+  },
+  {
+    "id": 83,
+    "nome": "Calça Sarja Country Cáqui",
+    "destaque": false,
+    "preco": "R$ 279,90",
+    "categoria": "calcas",
+    "categorias": [
+      "calcas",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/586631.webp",
+    "descricao": "Calça Sarja Country Cáqui em denim resistente com costura tripla nas laterais e modelagem ideal para usar com bota."
+  },
+  {
+    "id": 84,
+    "nome": "Calça Alfaiataria Campo",
+    "destaque": false,
+    "preco": "R$ 294,90",
+    "categoria": "calcas",
+    "categorias": [
+      "calcas",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/59496627.webp",
+    "descricao": "Calça Alfaiataria Campo em denim resistente com costura tripla nas laterais e modelagem ideal para usar com bota."
+  },
+  {
+    "id": 85,
+    "nome": "Calça Chino Bege Masculina",
+    "destaque": false,
+    "preco": "R$ 309,90",
+    "categoria": "calcas",
+    "categorias": [
+      "calcas",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/12305279.webp",
+    "descricao": "Calça Chino Bege Masculina em denim resistente com costura tripla nas laterais e modelagem ideal para usar com bota."
+  },
+  {
+    "id": 86,
+    "nome": "Calça Jeans Corte Reto",
+    "destaque": false,
+    "preco": "R$ 324,90",
+    "categoria": "calcas",
+    "categorias": [
+      "calcas",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/3194266.webp",
+    "descricao": "Calça Jeans Corte Reto em denim resistente com costura tripla nas laterais e modelagem ideal para usar com bota."
+  },
+  {
+    "id": 87,
+    "nome": "Calça Jeans Broken Twill Ranch",
+    "destaque": true,
+    "preco": "R$ 339,90",
+    "categoria": "calcas",
+    "categorias": [
+      "calcas",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/calcas/calcas-01.jpg",
+    "descricao": "Calça Jeans Broken Twill Ranch em denim resistente com costura tripla nas laterais e modelagem ideal para usar com bota."
+  },
+  {
+    "id": 88,
+    "nome": "Calça Jeans Bordado Traseiro",
+    "destaque": false,
+    "preco": "R$ 354,90",
+    "categoria": "calcas",
+    "categorias": [
+      "calcas",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/calcas/calcas-02.jpg",
+    "descricao": "Calça Jeans Bordado Traseiro em denim resistente com costura tripla nas laterais e modelagem ideal para usar com bota."
+  },
+  {
+    "id": 89,
+    "nome": "Calça Jeans Clássica Lida",
+    "destaque": false,
+    "preco": "R$ 369,90",
+    "categoria": "calcas",
+    "categorias": [
+      "calcas",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/calcas/calcas-03.jpg",
+    "descricao": "Calça Jeans Clássica Lida em denim resistente com costura tripla nas laterais e modelagem ideal para usar com bota."
+  },
+  {
+    "id": 90,
+    "nome": "Calça Jeans Azul Escuro",
+    "destaque": false,
+    "preco": "R$ 384,90",
+    "categoria": "calcas",
+    "categorias": [
+      "calcas",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/calcas/calcas-04.jpg",
+    "descricao": "Calça Jeans Azul Escuro em denim resistente com costura tripla nas laterais e modelagem ideal para usar com bota."
+  },
+  {
+    "id": 91,
+    "nome": "Calça Jeans Cintura Alta Feminina",
+    "destaque": false,
+    "preco": "R$ 259,90",
+    "categoria": "calcas",
+    "categorias": [
+      "calcas",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/3194266.webp",
+    "descricao": "Calça Jeans Cintura Alta Feminina com elastano confortável, cintura anatomizada e acabamento premium."
+  },
+  {
+    "id": 92,
+    "nome": "Calça Jeans Flare Country",
+    "destaque": false,
+    "preco": "R$ 275,90",
+    "categoria": "calcas",
+    "categorias": [
+      "calcas",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/10318621.webp",
+    "descricao": "Calça Jeans Flare Country com elastano confortável, cintura anatomizada e acabamento premium."
+  },
+  {
+    "id": 93,
+    "nome": "Calça Jeans Índigo Feminina",
+    "destaque": false,
+    "preco": "R$ 291,90",
+    "categoria": "calcas",
+    "categorias": [
+      "calcas",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/59495809.webp",
+    "descricao": "Calça Jeans Índigo Feminina com elastano confortável, cintura anatomizada e acabamento premium."
+  },
+  {
+    "id": 94,
+    "nome": "Calça Sarja Feminina Campo",
+    "destaque": false,
+    "preco": "R$ 307,90",
+    "categoria": "calcas",
+    "categorias": [
+      "calcas",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/586631.webp",
+    "descricao": "Calça Sarja Feminina Campo com elastano confortável, cintura anatomizada e acabamento premium."
+  },
+  {
+    "id": 95,
+    "nome": "Calça Social Country Feminina",
+    "destaque": false,
+    "preco": "R$ 323,90",
+    "categoria": "calcas",
+    "categorias": [
+      "calcas",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/59496627.webp",
+    "descricao": "Calça Social Country Feminina com elastano confortável, cintura anatomizada e acabamento premium."
+  },
+  {
+    "id": 96,
+    "nome": "Calça Chino Feminina Bege",
+    "destaque": false,
+    "preco": "R$ 339,90",
+    "categoria": "calcas",
+    "categorias": [
+      "calcas",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/12305279.webp",
+    "descricao": "Calça Chino Feminina Bege com elastano confortável, cintura anatomizada e acabamento premium."
+  },
+  {
+    "id": 97,
+    "nome": "Calça Jeans Feminina Rodeio",
+    "destaque": false,
+    "preco": "R$ 355,90",
+    "categoria": "calcas",
+    "categorias": [
+      "calcas",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/calcas/calcas-01.jpg",
+    "descricao": "Calça Jeans Feminina Rodeio com elastano confortável, cintura anatomizada e acabamento premium."
+  },
+  {
+    "id": 98,
+    "nome": "Calça Jeans Bolso Bordado",
+    "destaque": false,
+    "preco": "R$ 371,90",
+    "categoria": "calcas",
+    "categorias": [
+      "calcas",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/calcas/calcas-02.jpg",
+    "descricao": "Calça Jeans Bolso Bordado com elastano confortável, cintura anatomizada e acabamento premium."
+  },
+  {
+    "id": 99,
+    "nome": "Calça Jeans Azul Médio Feminina",
+    "destaque": false,
+    "preco": "R$ 387,90",
+    "categoria": "calcas",
+    "categorias": [
+      "calcas",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/calcas/calcas-03.jpg",
+    "descricao": "Calça Jeans Azul Médio Feminina com elastano confortável, cintura anatomizada e acabamento premium."
+  },
+  {
+    "id": 100,
+    "nome": "Calça Jeans Escura Feminina",
+    "destaque": false,
+    "preco": "R$ 403,90",
+    "categoria": "calcas",
+    "categorias": [
+      "calcas",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/calcas/calcas-04.jpg",
+    "descricao": "Calça Jeans Escura Feminina com elastano confortável, cintura anatomizada e acabamento premium."
+  },
+  {
+    "id": 101,
+    "nome": "Chapéu Cowboy Feltro Marrom",
+    "destaque": true,
+    "preco": "R$ 320,00",
+    "categoria": "chapeus",
+    "categorias": [
+      "chapeus",
+      "masculino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/49015030.webp",
+    "descricao": "Chapéu Cowboy Feltro Marrom estruturado com carneira interna macia, aba moldável e excelente proteção solar."
+  },
+  {
+    "id": 102,
+    "nome": "Chapéu Texas Clássico Aba Larga",
+    "destaque": false,
+    "preco": "R$ 345,00",
+    "categoria": "chapeus",
+    "categorias": [
+      "chapeus",
+      "masculino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/105654202.webp",
+    "descricao": "Chapéu Texas Clássico Aba Larga estruturado com carneira interna macia, aba moldável e excelente proteção solar."
+  },
+  {
+    "id": 103,
+    "nome": "Chapéu Feltro Vinho Selaria",
+    "destaque": false,
+    "preco": "R$ 370,00",
+    "categoria": "chapeus",
+    "categorias": [
+      "chapeus",
+      "masculino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/117026602.webp",
+    "descricao": "Chapéu Feltro Vinho Selaria estruturado com carneira interna macia, aba moldável e excelente proteção solar."
+  },
+  {
+    "id": 104,
+    "nome": "Chapéu Feltro Preto Rodeio",
+    "destaque": false,
+    "preco": "R$ 395,00",
+    "categoria": "chapeus",
+    "categorias": [
+      "chapeus",
+      "masculino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/2749193.webp",
+    "descricao": "Chapéu Feltro Preto Rodeio estruturado com carneira interna macia, aba moldável e excelente proteção solar."
+  },
+  {
+    "id": 105,
+    "nome": "Chapéu Cowboy Branco Calgary",
+    "destaque": false,
+    "preco": "R$ 420,00",
+    "categoria": "chapeus",
+    "categorias": [
+      "chapeus",
+      "masculino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/151128824.webp",
+    "descricao": "Chapéu Cowboy Branco Calgary estruturado com carneira interna macia, aba moldável e excelente proteção solar."
+  },
+  {
+    "id": 106,
+    "nome": "Chapéu Fedora Lã Café",
+    "destaque": false,
+    "preco": "R$ 445,00",
+    "categoria": "chapeus",
+    "categorias": [
+      "chapeus",
+      "masculino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/158035033.webp",
+    "descricao": "Chapéu Fedora Lã Café estruturado com carneira interna macia, aba moldável e excelente proteção solar."
+  },
+  {
+    "id": 107,
+    "nome": "Chapéu Texas Arena",
+    "destaque": false,
+    "preco": "R$ 470,00",
+    "categoria": "chapeus",
+    "categorias": [
+      "chapeus",
+      "masculino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/105654218.webp",
+    "descricao": "Chapéu Texas Arena estruturado com carneira interna macia, aba moldável e excelente proteção solar."
+  },
+  {
+    "id": 108,
+    "nome": "Chapéu Stetson Tradicional",
+    "destaque": false,
+    "preco": "R$ 495,00",
+    "categoria": "chapeus",
+    "categorias": [
+      "chapeus",
+      "masculino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/6750278.webp",
+    "descricao": "Chapéu Stetson Tradicional estruturado com carneira interna macia, aba moldável e excelente proteção solar."
+  },
+  {
+    "id": 109,
+    "nome": "Chapéu Country Clássico",
+    "destaque": false,
+    "preco": "R$ 520,00",
+    "categoria": "chapeus",
+    "categorias": [
+      "chapeus",
+      "masculino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/vitrine/chapeus/chapeus-01.jpg",
+    "descricao": "Chapéu Country Clássico estruturado com carneira interna macia, aba moldável e excelente proteção solar."
+  },
+  {
+    "id": 110,
+    "nome": "Chapéu Palha Natural Fazenda",
+    "destaque": false,
+    "preco": "R$ 545,00",
+    "categoria": "chapeus",
+    "categorias": [
+      "chapeus",
+      "masculino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/vitrine/chapeus/chapeus-02.jpg",
+    "descricao": "Chapéu Palha Natural Fazenda estruturado com carneira interna macia, aba moldável e excelente proteção solar."
+  },
+  {
+    "id": 111,
+    "nome": "Chapéu Cowgirl Feltro Caramelo",
+    "destaque": false,
+    "preco": "R$ 310,00",
+    "categoria": "chapeus",
+    "categorias": [
+      "chapeus",
+      "feminino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/49015030.webp",
+    "descricao": "Chapéu Cowgirl Feltro Caramelo com banda decorativa elegante, copa firme e acabamento de alto padrão."
+  },
+  {
+    "id": 112,
+    "nome": "Chapéu Feminino Texas",
+    "destaque": false,
+    "preco": "R$ 334,00",
+    "categoria": "chapeus",
+    "categorias": [
+      "chapeus",
+      "feminino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/105654202.webp",
+    "descricao": "Chapéu Feminino Texas com banda decorativa elegante, copa firme e acabamento de alto padrão."
+  },
+  {
+    "id": 113,
+    "nome": "Chapéu Feltro Vinho Feminino",
+    "destaque": false,
+    "preco": "R$ 358,00",
+    "categoria": "chapeus",
+    "categorias": [
+      "chapeus",
+      "feminino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/117026602.webp",
+    "descricao": "Chapéu Feltro Vinho Feminino com banda decorativa elegante, copa firme e acabamento de alto padrão."
+  },
+  {
+    "id": 114,
+    "nome": "Chapéu Preto Aba Larga Feminino",
+    "destaque": false,
+    "preco": "R$ 382,00",
+    "categoria": "chapeus",
+    "categorias": [
+      "chapeus",
+      "feminino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/2749193.webp",
+    "descricao": "Chapéu Preto Aba Larga Feminino com banda decorativa elegante, copa firme e acabamento de alto padrão."
+  },
+  {
+    "id": 115,
+    "nome": "Chapéu Branco Rodeio Feminino",
+    "destaque": false,
+    "preco": "R$ 406,00",
+    "categoria": "chapeus",
+    "categorias": [
+      "chapeus",
+      "feminino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/151128824.webp",
+    "descricao": "Chapéu Branco Rodeio Feminino com banda decorativa elegante, copa firme e acabamento de alto padrão."
+  },
+  {
+    "id": 116,
+    "nome": "Chapéu Fedora Marrom Feminino",
+    "destaque": false,
+    "preco": "R$ 430,00",
+    "categoria": "chapeus",
+    "categorias": [
+      "chapeus",
+      "feminino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/158035033.webp",
+    "descricao": "Chapéu Fedora Marrom Feminino com banda decorativa elegante, copa firme e acabamento de alto padrão."
+  },
+  {
+    "id": 117,
+    "nome": "Chapéu Country Feminino Arena",
+    "destaque": false,
+    "preco": "R$ 454,00",
+    "categoria": "chapeus",
+    "categorias": [
+      "chapeus",
+      "feminino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/105654218.webp",
+    "descricao": "Chapéu Country Feminino Arena com banda decorativa elegante, copa firme e acabamento de alto padrão."
+  },
+  {
+    "id": 118,
+    "nome": "Chapéu Stetson Feminino",
+    "destaque": false,
+    "preco": "R$ 478,00",
+    "categoria": "chapeus",
+    "categorias": [
+      "chapeus",
+      "feminino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/6750278.webp",
+    "descricao": "Chapéu Stetson Feminino com banda decorativa elegante, copa firme e acabamento de alto padrão."
+  },
+  {
+    "id": 119,
+    "nome": "Chapéu Western Feminino",
+    "destaque": false,
+    "preco": "R$ 502,00",
+    "categoria": "chapeus",
+    "categorias": [
+      "chapeus",
+      "feminino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/vitrine/chapeus/chapeus-01.jpg",
     "descricao": "Chapéu Western Feminino com banda decorativa elegante, copa firme e acabamento de alto padrão."
+  },
+  {
+    "id": 120,
+    "nome": "Chapéu Palha Trançada Feminino",
+    "destaque": false,
+    "preco": "R$ 526,00",
+    "categoria": "chapeus",
+    "categorias": [
+      "chapeus",
+      "feminino",
+      "acessorios"
+    ],
+    "imagem": "/static/img/produtos/vitrine/chapeus/chapeus-02.jpg",
+    "descricao": "Chapéu Palha Trançada Feminino com banda decorativa elegante, copa firme e acabamento de alto padrão."
+  },
+  {
+    "id": 121,
+    "nome": "Cinto Couro Bovino Fivela Prata",
+    "destaque": false,
+    "preco": "R$ 129,90",
+    "categoria": "acessorios",
+    "categorias": [
+      "acessorios",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/acessorios/acessorios-20.jpg",
+    "descricao": "Cinto Couro Bovino Fivela Prata desenvolvido com materiais resistentes e acabamento típico da linha Ranch 22."
+  },
+  {
+    "id": 122,
+    "nome": "Cinto Country Tradicional",
+    "destaque": false,
+    "preco": "R$ 154,90",
+    "categoria": "acessorios",
+    "categorias": [
+      "acessorios",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/acessorios/acessorios-21.jpg",
+    "descricao": "Cinto Country Tradicional desenvolvido com materiais resistentes e acabamento típico da linha Ranch 22."
+  },
+  {
+    "id": 123,
+    "nome": "Cinto Couro Textura Croco",
+    "destaque": false,
+    "preco": "R$ 179,90",
+    "categoria": "acessorios",
+    "categorias": [
+      "acessorios",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/acessorios/acessorios-22.jpg",
+    "descricao": "Cinto Couro Textura Croco desenvolvido com materiais resistentes e acabamento típico da linha Ranch 22."
+  },
+  {
+    "id": 124,
+    "nome": "Fivela Country Couro & Metal",
+    "destaque": false,
+    "preco": "R$ 204,90",
+    "categoria": "acessorios",
+    "categorias": [
+      "acessorios",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/acessorios/acessorios-23.jpg",
+    "descricao": "Fivela Country Couro & Metal desenvolvido com materiais resistentes e acabamento típico da linha Ranch 22."
+  },
+  {
+    "id": 125,
+    "nome": "Bandana Paisley Algodão",
+    "destaque": false,
+    "preco": "R$ 229,90",
+    "categoria": "acessorios",
+    "categorias": [
+      "acessorios",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/10958961.webp",
+    "descricao": "Bandana Paisley Algodão desenvolvido com materiais resistentes e acabamento típico da linha Ranch 22."
+  },
+  {
+    "id": 126,
+    "nome": "Lenço Country Pescoço",
+    "destaque": false,
+    "preco": "R$ 254,90",
+    "categoria": "acessorios",
+    "categorias": [
+      "acessorios",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/1946792.webp",
+    "descricao": "Lenço Country Pescoço desenvolvido com materiais resistentes e acabamento típico da linha Ranch 22."
+  },
+  {
+    "id": 127,
+    "nome": "Óculos Escuros Rodeio Preto",
+    "destaque": false,
+    "preco": "R$ 279,90",
+    "categoria": "acessorios",
+    "categorias": [
+      "acessorios",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/acessorios/acessorios-01.webp",
+    "descricao": "Óculos Escuros Rodeio Preto desenvolvido com materiais resistentes e acabamento típico da linha Ranch 22."
+  },
+  {
+    "id": 128,
+    "nome": "Óculos Clássico Sol Campo",
+    "destaque": false,
+    "preco": "R$ 304,90",
+    "categoria": "acessorios",
+    "categorias": [
+      "acessorios",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/acessorios/acessorios-02.webp",
+    "descricao": "Óculos Clássico Sol Campo desenvolvido com materiais resistentes e acabamento típico da linha Ranch 22."
+  },
+  {
+    "id": 129,
+    "nome": "Relógio Pulseira Couro Marrom",
+    "destaque": false,
+    "preco": "R$ 329,90",
+    "categoria": "acessorios",
+    "categorias": [
+      "acessorios",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/acessorios/acessorios-06.webp",
+    "descricao": "Relógio Pulseira Couro Marrom desenvolvido com materiais resistentes e acabamento típico da linha Ranch 22."
+  },
+  {
+    "id": 130,
+    "nome": "Relógio Clássico Dourado Couro",
+    "destaque": false,
+    "preco": "R$ 354,90",
+    "categoria": "acessorios",
+    "categorias": [
+      "acessorios",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/acessorios/acessorios-07.webp",
+    "descricao": "Relógio Clássico Dourado Couro desenvolvido com materiais resistentes e acabamento típico da linha Ranch 22."
+  },
+  {
+    "id": 131,
+    "nome": "Colar Country Pingente Ferradura",
+    "destaque": true,
+    "preco": "R$ 119,90",
+    "categoria": "acessorios",
+    "categorias": [
+      "acessorios",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/colar.png",
+    "descricao": "Colar Country Pingente Ferradura pensado para completar o visual country feminino com charme e durabilidade."
+  },
+  {
+    "id": 132,
+    "nome": "Bandana Vermelha Paisley",
+    "destaque": false,
+    "preco": "R$ 139,90",
+    "categoria": "acessorios",
+    "categorias": [
+      "acessorios",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/129662788.webp",
+    "descricao": "Bandana Vermelha Paisley pensado para completar o visual country feminino com charme e durabilidade."
+  },
+  {
+    "id": 133,
+    "nome": "Lenço Country Estampado",
+    "destaque": false,
+    "preco": "R$ 159,90",
+    "categoria": "acessorios",
+    "categorias": [
+      "acessorios",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/74480938.webp",
+    "descricao": "Lenço Country Estampado pensado para completar o visual country feminino com charme e durabilidade."
+  },
+  {
+    "id": 134,
+    "nome": "Brinco Cristal Verde Campo",
+    "destaque": false,
+    "preco": "R$ 179,90",
+    "categoria": "acessorios",
+    "categorias": [
+      "acessorios",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/acessorios/acessorios-17.webp",
+    "descricao": "Brinco Cristal Verde Campo pensado para completar o visual country feminino com charme e durabilidade."
+  },
+  {
+    "id": 135,
+    "nome": "Brinco Oval Pedra Natural",
+    "destaque": false,
+    "preco": "R$ 199,90",
+    "categoria": "acessorios",
+    "categorias": [
+      "acessorios",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/acessorios/acessorios-18.webp",
+    "descricao": "Brinco Oval Pedra Natural pensado para completar o visual country feminino com charme e durabilidade."
+  },
+  {
+    "id": 136,
+    "nome": "Brinco Western Dourado",
+    "destaque": false,
+    "preco": "R$ 219,90",
+    "categoria": "acessorios",
+    "categorias": [
+      "acessorios",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/acessorios/acessorios-19.webp",
+    "descricao": "Brinco Western Dourado pensado para completar o visual country feminino com charme e durabilidade."
+  },
+  {
+    "id": 137,
+    "nome": "Relógio Feminino Prata",
+    "destaque": false,
+    "preco": "R$ 239,90",
+    "categoria": "acessorios",
+    "categorias": [
+      "acessorios",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/acessorios/acessorios-14.webp",
+    "descricao": "Relógio Feminino Prata pensado para completar o visual country feminino com charme e durabilidade."
+  },
+  {
+    "id": 138,
+    "nome": "Relógio Feminino Dourado",
+    "destaque": false,
+    "preco": "R$ 259,90",
+    "categoria": "acessorios",
+    "categorias": [
+      "acessorios",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/acessorios/acessorios-15.webp",
+    "descricao": "Relógio Feminino Dourado pensado para completar o visual country feminino com charme e durabilidade."
+  },
+  {
+    "id": 139,
+    "nome": "Relógio Feminino Clássico",
+    "destaque": false,
+    "preco": "R$ 279,90",
+    "categoria": "acessorios",
+    "categorias": [
+      "acessorios",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/acessorios/acessorios-16.webp",
+    "descricao": "Relógio Feminino Clássico pensado para completar o visual country feminino com charme e durabilidade."
+  },
+  {
+    "id": 140,
+    "nome": "Óculos de Sol Feminino Ranch",
+    "destaque": false,
+    "preco": "R$ 299,90",
+    "categoria": "acessorios",
+    "categorias": [
+      "acessorios",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/acessorios/acessorios-05.webp",
+    "descricao": "Óculos de Sol Feminino Ranch pensado para completar o visual country feminino com charme e durabilidade."
+  },
+  {
+    "id": 141,
+    "nome": "Caneca Esmaltada Rancho Clássica",
+    "destaque": false,
+    "preco": "R$ 89,90",
+    "categoria": "outros",
+    "categorias": [
+      "outros",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/82873054.webp",
+    "descricao": "Caneca Esmaltada Rancho Clássica prática e resistente para acompanhar suas viagens, cavalgadas e momentos no rancho."
+  },
+  {
+    "id": 142,
+    "nome": "Caneca Esmaltada Fazenda",
+    "destaque": false,
+    "preco": "R$ 119,90",
+    "categoria": "outros",
+    "categorias": [
+      "outros",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/65667512.webp",
+    "descricao": "Caneca Esmaltada Fazenda prática e resistente para acompanhar suas viagens, cavalgadas e momentos no rancho."
+  },
+  {
+    "id": 143,
+    "nome": "Caneca Ágata Café do Campo",
+    "destaque": false,
+    "preco": "R$ 149,90",
+    "categoria": "outros",
+    "categorias": [
+      "outros",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/198057093.webp",
+    "descricao": "Caneca Ágata Café do Campo prática e resistente para acompanhar suas viagens, cavalgadas e momentos no rancho."
+  },
+  {
+    "id": 144,
+    "nome": "Caneca Térmica Rústica",
+    "destaque": false,
+    "preco": "R$ 179,90",
+    "categoria": "outros",
+    "categorias": [
+      "outros",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/65358737.webp",
+    "descricao": "Caneca Térmica Rústica prática e resistente para acompanhar suas viagens, cavalgadas e momentos no rancho."
+  },
+  {
+    "id": 145,
+    "nome": "Caneca Esmaltada Acampamento",
+    "destaque": false,
+    "preco": "R$ 209,90",
+    "categoria": "outros",
+    "categorias": [
+      "outros",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/18793809.webp",
+    "descricao": "Caneca Esmaltada Acampamento prática e resistente para acompanhar suas viagens, cavalgadas e momentos no rancho."
+  },
+  {
+    "id": 146,
+    "nome": "Bolsa Viagem Azul Marinho",
+    "destaque": false,
+    "preco": "R$ 239,90",
+    "categoria": "outros",
+    "categorias": [
+      "outros",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/outros/outros-01.webp",
+    "descricao": "Bolsa Viagem Azul Marinho prática e resistente para acompanhar suas viagens, cavalgadas e momentos no rancho."
+  },
+  {
+    "id": 147,
+    "nome": "Bolsa Couro Transversal",
+    "destaque": false,
+    "preco": "R$ 269,90",
+    "categoria": "outros",
+    "categorias": [
+      "outros",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/outros/outros-02.webp",
+    "descricao": "Bolsa Couro Transversal prática e resistente para acompanhar suas viagens, cavalgadas e momentos no rancho."
+  },
+  {
+    "id": 148,
+    "nome": "Bolsa Executiva Campo",
+    "destaque": false,
+    "preco": "R$ 299,90",
+    "categoria": "outros",
+    "categorias": [
+      "outros",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/outros/outros-03.webp",
+    "descricao": "Bolsa Executiva Campo prática e resistente para acompanhar suas viagens, cavalgadas e momentos no rancho."
+  },
+  {
+    "id": 149,
+    "nome": "Mochila Branca Couro Sintético",
+    "destaque": false,
+    "preco": "R$ 329,90",
+    "categoria": "outros",
+    "categorias": [
+      "outros",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/outros/outros-04.webp",
+    "descricao": "Mochila Branca Couro Sintético prática e resistente para acompanhar suas viagens, cavalgadas e momentos no rancho."
+  },
+  {
+    "id": 150,
+    "nome": "Bolsa Preta Utilitária",
+    "destaque": false,
+    "preco": "R$ 359,90",
+    "categoria": "outros",
+    "categorias": [
+      "outros",
+      "masculino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/outros/outros-05.webp",
+    "descricao": "Bolsa Preta Utilitária prática e resistente para acompanhar suas viagens, cavalgadas e momentos no rancho."
+  },
+  {
+    "id": 151,
+    "nome": "Bolsa Feminina Azul Clássica",
+    "destaque": false,
+    "preco": "R$ 94,90",
+    "categoria": "outros",
+    "categorias": [
+      "outros",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/outros/outros-01.webp",
+    "descricao": "Bolsa Feminina Azul Clássica com ótimo espaço interno e acabamento pensado para a rotina country."
+  },
+  {
+    "id": 152,
+    "nome": "Bolsa Couro Caramelo Feminina",
+    "destaque": false,
+    "preco": "R$ 126,90",
+    "categoria": "outros",
+    "categorias": [
+      "outros",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/outros/outros-02.webp",
+    "descricao": "Bolsa Couro Caramelo Feminina com ótimo espaço interno e acabamento pensado para a rotina country."
+  },
+  {
+    "id": 153,
+    "nome": "Bolsa Estruturada Ranch",
+    "destaque": false,
+    "preco": "R$ 158,90",
+    "categoria": "outros",
+    "categorias": [
+      "outros",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/outros/outros-03.webp",
+    "descricao": "Bolsa Estruturada Ranch com ótimo espaço interno e acabamento pensado para a rotina country."
+  },
+  {
+    "id": 154,
+    "nome": "Mochila Feminina Off-White",
+    "destaque": false,
+    "preco": "R$ 190,90",
+    "categoria": "outros",
+    "categorias": [
+      "outros",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/outros/outros-04.webp",
+    "descricao": "Mochila Feminina Off-White com ótimo espaço interno e acabamento pensado para a rotina country."
+  },
+  {
+    "id": 155,
+    "nome": "Bolsa Feminina Preta Selaria",
+    "destaque": false,
+    "preco": "R$ 222,90",
+    "categoria": "outros",
+    "categorias": [
+      "outros",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/vitrine/outros/outros-05.webp",
+    "descricao": "Bolsa Feminina Preta Selaria com ótimo espaço interno e acabamento pensado para a rotina country."
+  },
+  {
+    "id": 156,
+    "nome": "Caneca Esmaltada Flores",
+    "destaque": false,
+    "preco": "R$ 254,90",
+    "categoria": "outros",
+    "categorias": [
+      "outros",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/82873054.webp",
+    "descricao": "Caneca Esmaltada Flores com ótimo espaço interno e acabamento pensado para a rotina country."
+  },
+  {
+    "id": 157,
+    "nome": "Caneca Fazenda Delicada",
+    "destaque": false,
+    "preco": "R$ 286,90",
+    "categoria": "outros",
+    "categorias": [
+      "outros",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/65667512.webp",
+    "descricao": "Caneca Fazenda Delicada com ótimo espaço interno e acabamento pensado para a rotina country."
+  },
+  {
+    "id": 158,
+    "nome": "Caneca Ágata Vintage",
+    "destaque": false,
+    "preco": "R$ 318,90",
+    "categoria": "outros",
+    "categorias": [
+      "outros",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/198057093.webp",
+    "descricao": "Caneca Ágata Vintage com ótimo espaço interno e acabamento pensado para a rotina country."
+  },
+  {
+    "id": 159,
+    "nome": "Caneca Rústica Café",
+    "destaque": false,
+    "preco": "R$ 350,90",
+    "categoria": "outros",
+    "categorias": [
+      "outros",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/65358737.webp",
+    "descricao": "Caneca Rústica Café com ótimo espaço interno e acabamento pensado para a rotina country."
+  },
+  {
+    "id": 160,
+    "nome": "Caneca Esmaltada Tradicional",
+    "destaque": false,
+    "preco": "R$ 382,90",
+    "categoria": "outros",
+    "categorias": [
+      "outros",
+      "feminino"
+    ],
+    "imagem": "/static/img/produtos/fotos-reais/18793809.webp",
+    "descricao": "Caneca Esmaltada Tradicional com ótimo espaço interno e acabamento pensado para a rotina country."
   }
 ]
