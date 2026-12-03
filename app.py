@@ -3,6 +3,8 @@ import json
 import shutil
 import hashlib
 import unicodedata
+import urllib.error
+import urllib.request
 from datetime import datetime
 from flask import Flask, request, jsonify, send_from_directory
 from flask_cors import CORS
@@ -21,20 +23,22 @@ app = Flask(
 app.secret_key = 'ranch22_chave_secreta_projeto_integrador_country'
 CORS(app, resources={r"/api/*": {"origins": "*"}})
 
-# Arquivos TXT que funcionam como banco de dados
-# Na Vercel (sistema de arquivos somente leitura), usa /tmp semeado pelos arquivos do repositório
+# Produtos usam TXT em disco; em produção, usuários ficam no Vercel Blob privado.
+# A Vercel copia somente o catálogo para /tmp, pois o armazenamento do deploy é somente leitura.
 SEED_PRODUTOS = os.path.join(BASE_DIR, 'produtos.txt')
 SEED_USUARIOS = os.path.join(BASE_DIR, 'usuarios.txt')
+VERCEL_RUNTIME = os.environ.get('VERCEL') == '1'
 
-if os.environ.get('VERCEL') == '1':
+if VERCEL_RUNTIME:
     ARQUIVO_PRODUTOS = os.path.join('/tmp', 'produtos.txt')
-    ARQUIVO_USUARIOS = os.path.join('/tmp', 'usuarios.txt')
-    for origem, destino in ((SEED_PRODUTOS, ARQUIVO_PRODUTOS), (SEED_USUARIOS, ARQUIVO_USUARIOS)):
-        if not os.path.exists(destino) and os.path.exists(origem):
-            shutil.copyfile(origem, destino)
+    ARQUIVO_USUARIOS = None
+    if not os.path.exists(ARQUIVO_PRODUTOS) and os.path.exists(SEED_PRODUTOS):
+        shutil.copyfile(SEED_PRODUTOS, ARQUIVO_PRODUTOS)
 else:
     ARQUIVO_PRODUTOS = SEED_PRODUTOS
     ARQUIVO_USUARIOS = SEED_USUARIOS
+
+CAMINHO_USUARIOS_BLOB = 'usuarios.txt'
 
 
 def hash_senha(senha):
@@ -77,11 +81,60 @@ def salvar_produtos(produtos):
 
 
 def ler_usuarios():
+    if VERCEL_RUNTIME:
+        token, store_id = _configurar_blob_usuarios()
+        url = f'https://{store_id}.private.blob.vercel-storage.com/{CAMINHO_USUARIOS_BLOB}'
+        pedido = urllib.request.Request(
+            url,
+            headers={
+                'Authorization': f'Bearer {token}',
+                'Cache-Control': 'no-cache',
+            },
+        )
+        try:
+            with urllib.request.urlopen(pedido, timeout=15) as resposta:
+                conteudo = resposta.read().decode('utf-8').strip()
+        except urllib.error.HTTPError as erro:
+            if erro.code == 404:
+                return []
+            raise RuntimeError('Não foi possível ler o arquivo privado de usuários.') from erro
+        except urllib.error.URLError as erro:
+            raise RuntimeError('Não foi possível conectar ao armazenamento privado de usuários.') from erro
+
+        if not conteudo:
+            return []
+        dados = json.loads(conteudo)
+        if not isinstance(dados, list):
+            raise RuntimeError('O arquivo privado de usuários tem um formato inválido.')
+        return dados
     return ler_arquivo_json(ARQUIVO_USUARIOS)
 
 
 def salvar_usuarios(usuarios):
+    if VERCEL_RUNTIME:
+        _configurar_blob_usuarios()
+        from vercel.blob import BlobClient
+
+        conteudo = json.dumps(usuarios, ensure_ascii=False, indent=2).encode('utf-8')
+        with BlobClient() as cliente:
+            cliente.put(
+                CAMINHO_USUARIOS_BLOB,
+                conteudo,
+                access='private',
+                overwrite=True,
+                content_type='text/plain',
+                cache_control_max_age=60,
+            )
+        return
     salvar_arquivo_json(ARQUIVO_USUARIOS, usuarios)
+
+
+def _configurar_blob_usuarios():
+    token = os.environ.get('BLOB_READ_WRITE_TOKEN')
+    store_id = os.environ.get('BLOB_STORE_ID', '').removeprefix('store_').lower()
+    if not token or not store_id:
+        raise RuntimeError('Configure BLOB_READ_WRITE_TOKEN e BLOB_STORE_ID para acessar os usuários privados.')
+    return token, store_id
 
 
 def gerar_proximo_id(lista):
@@ -348,7 +401,7 @@ if __name__ == '__main__':
     print("  RANCH 22 COUNTRY STORE — API FLASK")
     print("=" * 60)
     print(f"  * Produtos: {ARQUIVO_PRODUTOS}")
-    print(f"  * Usuários: {ARQUIVO_USUARIOS}")
+    print(f"  * Usuários: {'Vercel Blob privado' if VERCEL_RUNTIME else ARQUIVO_USUARIOS}")
     print("  * Servidor: http://127.0.0.1:5000")
     print("=" * 60)
     app.run(host='0.0.0.0', port=5000, debug=True)

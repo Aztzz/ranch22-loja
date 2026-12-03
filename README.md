@@ -34,7 +34,7 @@ A **Ranch 22 Country Store** é uma loja virtual completa voltada ao universo co
 | :--- | :--- | :--- |
 | **Front-end** | **JavaScript (ES6+)**, **React 19**, **Vite 8**, **React Router DOM 7**, **CSS3**, **React Icons** | Interface SPA responsiva, roteamento entre páginas, gerenciamento do carrinho (`Context API`) e consumo da API via `fetch`. |
 | **Back-end** | **Python 3**, **Flask**, **Flask-CORS**, **Hashlib (SHA-256)** | API REST responsável pelas rotas de autenticação (`/api/login`, `/api/cadastro`) e CRUD do catálogo (`/api/produtos`). |
-| **Banco de Dados** | **Arquivos TXT (`produtos.txt` e `usuarios.txt`)** estruturados em **JSON** | Persistência leve em texto puro (UTF-8), com leitura e gravação direta pelo back-end Flask. |
+| **Banco de Dados** | **`produtos.txt` e Blob privado para usuários** | Produtos usam TXT local; em produção, os dados de usuários ficam em um Blob privado autenticado. |
 | **Deploy / Nuvem** | **Vercel** (`vercel.json` + Serverless Python) | Hospedagem do front-end estático (`frontEnd/dist`) e execução da API Flask em função serverless (`/api/index.py`). |
 
 ---
@@ -77,7 +77,7 @@ flowchart LR
 ### Como funciona a comunicação com o Banco de Dados em TXT
 1. No arquivo [`app.py`](app.py), as funções `ler_arquivo_json(caminho)` e `salvar_arquivo_json(caminho, dados)` abrem `produtos.txt` e `usuarios.txt` com `encoding='utf-8'` e convertem os dados usando `json.load` e `json.dump`.
 2. **Segurança das senhas:** antes de salvar um usuário em `usuarios.txt`, a função `hash_senha()` aplica `hashlib.sha256` sobre a senha, evitando armazenamento em texto puro.
-3. **Adaptação para a Vercel:** como o sistema de arquivos da Vercel é somente leitura fora de `/tmp`, quando `VERCEL=1`, o `app.py` copia automaticamente `produtos.txt` e `usuarios.txt` do repositório para `/tmp/` na inicialização da função serverless, permitindo testar `POST`, `PUT`, `DELETE`, cadastro e login sem erro de permissão.
+3. **Adaptação para a Vercel:** produtos são copiados para `/tmp/` na inicialização da função. Em produção, usuários são lidos e gravados no Blob privado `usuarios.txt` usando as variáveis de ambiente do projeto.
 
 ---
 
@@ -102,7 +102,7 @@ Projeto-integrador/
 │   └── index.py                  # Ponto de entrada Serverless do Flask na Vercel
 ├── app.py                        # API REST Flask, hash SHA-256 e leitura/escrita dos TXT
 ├── produtos.txt                  # Banco de dados TXT com 160 produtos (JSON)
-├── usuarios.txt                  # Banco de dados TXT com contas de acesso (JSON)
+├── usuarios.txt                  # Arquivo local de desenvolvimento (ignorado pelo Git)
 ├── requirements.txt              # Dependências Python para a Vercel (Flask, Flask-CORS)
 ├── vercel.json                   # Configuração de build e roteamento SPA + /api/*
 ├── backEnd/
