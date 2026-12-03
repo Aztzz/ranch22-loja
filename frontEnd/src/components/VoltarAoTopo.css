@@ -1,0 +1,39 @@
+.botao-voltar-topo {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 1100;
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--dourado);
+  border-radius: 50%;
+  background: var(--marrom-escuro);
+  color: var(--dourado);
+  font-size: 1.2rem;
+  cursor: pointer;
+  box-shadow: 0 5px 18px rgba(29, 15, 8, 0.28);
+  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.botao-voltar-topo:hover {
+  transform: translateY(-4px);
+  background: var(--dourado);
+  color: var(--marrom-escuro);
+  box-shadow: 0 8px 22px rgba(29, 15, 8, 0.34);
+}
+
+.botao-voltar-topo:focus-visible {
+  outline: 3px solid var(--caramelo);
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .botao-voltar-topo {
+    right: 16px;
+    bottom: 16px;
+    width: 46px;
+    height: 46px;
+  }
+}
