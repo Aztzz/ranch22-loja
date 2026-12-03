@@ -1,7 +1,4 @@
-import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
-import { tamanhosProduto } from '../data/produtos'
-import useCarrinho from '../context/useCarrinho'
 import { converterPreco, formatarMoeda } from '../utils/moeda'
 
 function CardProduto({ 
@@ -11,36 +8,14 @@ function CardProduto({
   nome,
   preco, 
   descricao, 
-  categoria,
-  categorias,
-  botão = 'Comprar agora' 
+  categoria
 }) {
-  const [adicionado, setAdicionado] = useState(false)
-  const { adicionarItem } = useCarrinho()
   const navegar = useNavigate()
-  const escolherTamanho = tamanhosProduto({ categorias }).length > 0
   
   const nomeExibicao = titulo || nome || 'Produto Country'
   const precoNumerico = converterPreco(preco)
 
-  const tratarAdicionar = () => {
-    if (escolherTamanho) {
-      navegar(`/produto/${id}`)
-      return
-    }
-    adicionarItem({ 
-      id: id || `${nomeExibicao}-${precoNumerico}`,
-      imagem, 
-      titulo: nomeExibicao, 
-      preco: formatarMoeda(precoNumerico), 
-      descricao,
-      categoria 
-    })
-    setAdicionado(true)
-    setTimeout(() => {
-      setAdicionado(false)
-    }, 2500)
-  }
+  const abrirDetalhe = () => navegar(`/produto/${id}`)
 
   return (
     <div className="dentrodocard">
@@ -65,18 +40,12 @@ function CardProduto({
 
       <button
         type="button"
-        className={`btn-card-comprar ${adicionado ? 'btn-adicionado' : ''}`}
-        onClick={tratarAdicionar}
-        aria-label={escolherTamanho ? `Ver mais sobre ${nomeExibicao}` : `Adicionar ${nomeExibicao} ao carrinho`}
+        className="btn-card-comprar"
+        onClick={abrirDetalhe}
+        aria-label={`Ver mais sobre ${nomeExibicao}`}
       >
-        {escolherTamanho ? 'Ver mais' : adicionado ? '✓ Adicionado ao Carrinho' : botão}
+        Ver mais
       </button>
-
-      {adicionado && (
-        <p className="mensagem-sacola" role="status">
-          Produto adicionado com sucesso!
-        </p>
-      )}
     </div>
   )
 }
