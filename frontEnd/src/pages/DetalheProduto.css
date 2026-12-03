@@ -7,7 +7,7 @@
 
 /* ================= PÁGINA DE DETALHE DO PRODUTO ================= */
 .pagina-detalhe {
-  max-width: 1080px;
+  max-width: 1320px;
   margin: 0 auto;
   padding: 118px 28px 72px;
   min-height: 75vh;
@@ -106,10 +106,10 @@
   border: 1px solid var(--bege);
   border-radius: 10px;
   box-shadow: var(--sombra);
-  padding: 24px;
+  padding: 28px;
   display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr) minmax(280px, 0.85fr);
-  gap: 28px;
+  grid-template-columns: minmax(0, 1.15fr) minmax(320px, 1fr) minmax(290px, 0.82fr);
+  gap: clamp(20px, 2vw, 30px);
   align-items: start;
 }
 
@@ -236,8 +236,8 @@
 
 .informacoes-detalhe h1 {
   margin: 4px 0 10px;
-  font-size: clamp(1.4rem, 2.1vw, 1.85rem);
-  line-height: 1.2;
+  font-size: clamp(1.5rem, 1.9vw, 2rem);
+  line-height: 1.18;
   font-weight: 700;
   color: var(--texto-escuro);
 }
@@ -384,9 +384,9 @@
   margin: 0;
   padding-left: 18px;
   display: grid;
-  gap: 8px;
+  gap: 10px;
   font-size: 0.94rem;
-  line-height: 1.45;
+  line-height: 1.55;
   color: var(--marrom);
 }
 
@@ -394,10 +394,10 @@
 .compra-detalhe {
   border: 1px solid var(--bege);
   border-radius: 8px;
-  padding: 20px;
+  padding: 22px;
   background: #fff;
   display: grid;
-  gap: 16px;
+  gap: 18px;
 }
 
 .compra-frete {
@@ -630,7 +630,7 @@
 }
 
 /* ---------- Responsividade ---------- */
-@media (max-width: 1040px) {
+@media (max-width: 1120px) {
   .detalhe-card-principal {
     grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
   }
