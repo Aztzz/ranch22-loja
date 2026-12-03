@@ -31,8 +31,14 @@
 
 @media (max-width: 600px) {
   .botao-voltar-topo {
-    right: 16px;
-    bottom: 16px;
+    position: fixed !important;
+    display: grid !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    pointer-events: auto !important;
+    z-index: 2000;
+    right: max(16px, env(safe-area-inset-right));
+    bottom: calc(16px + env(safe-area-inset-bottom));
     width: 46px;
     height: 46px;
   }
