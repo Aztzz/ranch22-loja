@@ -1,10 +1,10 @@
 import os
 import json
-import shutil
 import hashlib
 import unicodedata
 import urllib.error
 import urllib.request
+import time
 from datetime import datetime
 from flask import Flask, request, jsonify, send_from_directory
 from flask_cors import CORS
@@ -23,22 +23,16 @@ app = Flask(
 app.secret_key = 'ranch22_chave_secreta_projeto_integrador_country'
 CORS(app, resources={r"/api/*": {"origins": "*"}})
 
-# Produtos usam TXT em disco; em produção, usuários ficam no Vercel Blob privado.
-# A Vercel copia somente o catálogo para /tmp, pois o armazenamento do deploy é somente leitura.
+# O catálogo continua em produtos.txt localmente e no Blob privado em produção.
 SEED_PRODUTOS = os.path.join(BASE_DIR, 'produtos.txt')
 SEED_USUARIOS = os.path.join(BASE_DIR, 'usuarios.txt')
 VERCEL_RUNTIME = os.environ.get('VERCEL') == '1'
 
-if VERCEL_RUNTIME:
-    ARQUIVO_PRODUTOS = os.path.join('/tmp', 'produtos.txt')
-    ARQUIVO_USUARIOS = None
-    if not os.path.exists(ARQUIVO_PRODUTOS) and os.path.exists(SEED_PRODUTOS):
-        shutil.copyfile(SEED_PRODUTOS, ARQUIVO_PRODUTOS)
-else:
-    ARQUIVO_PRODUTOS = SEED_PRODUTOS
-    ARQUIVO_USUARIOS = SEED_USUARIOS
+ARQUIVO_PRODUTOS = SEED_PRODUTOS
+ARQUIVO_USUARIOS = None if VERCEL_RUNTIME else SEED_USUARIOS
 
 CAMINHO_USUARIOS_BLOB = 'usuarios.txt'
+CAMINHO_PRODUTOS_BLOB = 'produtos.txt'
 
 
 def hash_senha(senha):
@@ -68,21 +62,74 @@ def ler_arquivo_json(caminho):
 
 def salvar_arquivo_json(caminho, dados):
     """Salva uma lista de dados no arquivo TXT no formato JSON."""
-    with open(caminho, 'w', encoding='utf-8') as f:
+    temporario = f'{caminho}.tmp'
+    with open(temporario, 'w', encoding='utf-8') as f:
         json.dump(dados, f, ensure_ascii=False, indent=2)
+    os.replace(temporario, caminho)
 
 
 def ler_produtos():
+    if VERCEL_RUNTIME:
+        produtos = _ler_lista_blob(CAMINHO_PRODUTOS_BLOB)
+        if produtos is not None:
+            return produtos
+        # Primeiro acesso: copia o TXT que acompanha o deploy para o Blob durável.
+        produtos = ler_arquivo_json(SEED_PRODUTOS)
+        salvar_produtos(produtos)
+        return produtos
     return ler_arquivo_json(ARQUIVO_PRODUTOS)
 
 
 def salvar_produtos(produtos):
+    if VERCEL_RUNTIME:
+        _configurar_blob()
+        from vercel.blob import sync as blob
+
+        conteudo = json.dumps(produtos, ensure_ascii=False, indent=2).encode('utf-8')
+        blob.put_blob(
+            CAMINHO_PRODUTOS_BLOB,
+            conteudo,
+            access='private',
+            allow_overwrite=True,
+            content_type='text/plain; charset=utf-8',
+            cache_control_max_age=60,
+        )
+        return
     salvar_arquivo_json(ARQUIVO_PRODUTOS, produtos)
+
+
+def _ler_lista_blob(caminho):
+    token, store_id = _configurar_blob()
+    # Evita receber do cache uma versão anterior após cadastrar ou editar um item.
+    url = f'https://{store_id}.private.blob.vercel-storage.com/{caminho}?v={time.time_ns()}'
+    pedido = urllib.request.Request(
+        url,
+        headers={
+            'Authorization': f'Bearer {token}',
+            'Cache-Control': 'no-cache',
+        },
+    )
+    try:
+        with urllib.request.urlopen(pedido, timeout=20) as resposta:
+            conteudo = resposta.read().decode('utf-8').strip()
+    except urllib.error.HTTPError as erro:
+        if erro.code == 404:
+            return None
+        raise RuntimeError(f'Não foi possível ler {caminho} do Blob privado.') from erro
+    except urllib.error.URLError as erro:
+        raise RuntimeError('Não foi possível conectar ao Blob privado da loja.') from erro
+
+    if not conteudo:
+        return []
+    dados = json.loads(conteudo)
+    if not isinstance(dados, list):
+        raise RuntimeError(f'O arquivo {caminho} tem um formato inválido.')
+    return dados
 
 
 def ler_usuarios():
     if VERCEL_RUNTIME:
-        token, store_id = _configurar_blob_usuarios()
+        token, store_id = _configurar_blob()
         url = f'https://{store_id}.private.blob.vercel-storage.com/{CAMINHO_USUARIOS_BLOB}'
         pedido = urllib.request.Request(
             url,
@@ -112,28 +159,27 @@ def ler_usuarios():
 
 def salvar_usuarios(usuarios):
     if VERCEL_RUNTIME:
-        _configurar_blob_usuarios()
-        from vercel.blob import BlobClient
+        _configurar_blob()
+        from vercel.blob import sync as blob
 
         conteudo = json.dumps(usuarios, ensure_ascii=False, indent=2).encode('utf-8')
-        with BlobClient() as cliente:
-            cliente.put(
-                CAMINHO_USUARIOS_BLOB,
-                conteudo,
-                access='private',
-                overwrite=True,
-                content_type='text/plain',
-                cache_control_max_age=60,
-            )
+        blob.put_blob(
+            CAMINHO_USUARIOS_BLOB,
+            conteudo,
+            access='private',
+            allow_overwrite=True,
+            content_type='text/plain',
+            cache_control_max_age=60,
+        )
         return
     salvar_arquivo_json(ARQUIVO_USUARIOS, usuarios)
 
 
-def _configurar_blob_usuarios():
-    token = os.environ.get('BLOB_READ_WRITE_TOKEN')
+def _configurar_blob():
+    token = os.environ.get('BLOB_READ_WRITE_TOKEN') or os.environ.get('VERCEL_OIDC_TOKEN')
     store_id = os.environ.get('BLOB_STORE_ID', '').removeprefix('store_').lower()
     if not token or not store_id:
-        raise RuntimeError('Configure BLOB_READ_WRITE_TOKEN e BLOB_STORE_ID para acessar os usuários privados.')
+        raise RuntimeError('Configure as credenciais do Blob e BLOB_STORE_ID para acessar o Blob privado da loja.')
     return token, store_id
 
 
@@ -242,7 +288,6 @@ def api_cadastrar_produto():
     if not nome or not preco or not categorias:
         return jsonify({'erro': 'Campos nome, preco e categoria são obrigatórios.'}), 400
 
-    produtos = ler_produtos()
     imagens = dados.get('imagens')
     if not isinstance(imagens, list):
         imagens = []
@@ -252,6 +297,7 @@ def api_cadastrar_produto():
         imagens = [imagem]
     if imagens:
         imagem = imagens[0]
+    produtos = ler_produtos()
     novo_prod = {
         'id': gerar_proximo_id(produtos),
         'nome': nome,
@@ -311,18 +357,9 @@ def api_atualizar_produto(produto_id):
 @app.route('/api/produtos/<int:produto_id>', methods=['DELETE'])
 def api_excluir_produto(produto_id):
     produtos = ler_produtos()
-    restantes = []
-    achou = False
-
-    for p in produtos:
-        if p.get('id') == produto_id:
-            achou = True
-        else:
-            restantes.append(p)
-
-    if not achou:
+    restantes = [p for p in produtos if p.get('id') != produto_id]
+    if len(restantes) == len(produtos):
         return jsonify({'erro': 'Produto não encontrado.'}), 404
-
     salvar_produtos(restantes)
     return jsonify({'sucesso': True, 'id': produto_id}), 200
 
@@ -400,7 +437,7 @@ if __name__ == '__main__':
     print("=" * 60)
     print("  RANCH 22 COUNTRY STORE — API FLASK")
     print("=" * 60)
-    print(f"  * Produtos: {ARQUIVO_PRODUTOS}")
+    print(f"  * Produtos: {'produtos.txt no Vercel Blob privado' if VERCEL_RUNTIME else ARQUIVO_PRODUTOS}")
     print(f"  * Usuários: {'Vercel Blob privado' if VERCEL_RUNTIME else ARQUIVO_USUARIOS}")
     print("  * Servidor: http://127.0.0.1:5000")
     print("=" * 60)

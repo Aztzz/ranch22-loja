@@ -5,6 +5,37 @@ import './CadastrarProduto.css'
 
 const API_PRODUTOS = '/api/produtos'
 const IMAGEM_FALLBACK = '/static/img/produtos/bota-dgo.jpg'
+const LIMITE_ENVIO_PRODUTO = 3.5 * 1024 * 1024
+
+function lerComoDataUrl(arquivo) {
+  return new Promise((resolve, reject) => {
+    const leitor = new FileReader()
+    leitor.onload = () => resolve(leitor.result)
+    leitor.onerror = () => reject(new Error(`Não foi possível ler ${arquivo.name}.`))
+    leitor.readAsDataURL(arquivo)
+  })
+}
+
+async function prepararImagem(arquivo) {
+  const tipo = arquivo.type.toLowerCase()
+  const preservarOriginal = arquivo.size <= 700 * 1024 ||
+    tipo.includes('gif') || tipo.includes('svg') || typeof createImageBitmap !== 'function'
+  if (preservarOriginal) return lerComoDataUrl(arquivo)
+
+  try {
+    const bitmap = await createImageBitmap(arquivo)
+    const escala = Math.min(1, 1600 / Math.max(bitmap.width, bitmap.height))
+    const canvas = document.createElement('canvas')
+    canvas.width = Math.max(1, Math.round(bitmap.width * escala))
+    canvas.height = Math.max(1, Math.round(bitmap.height * escala))
+    canvas.getContext('2d').drawImage(bitmap, 0, 0, canvas.width, canvas.height)
+    bitmap.close()
+    const comprimida = await new Promise((resolve) => canvas.toBlob(resolve, 'image/webp', 0.8))
+    return comprimida ? lerComoDataUrl(comprimida) : lerComoDataUrl(arquivo)
+  } catch {
+    return lerComoDataUrl(arquivo)
+  }
+}
 
 const opcoesCategoria = [
   ...CATEGORIAS_LOJA.filter(opcao => opcao.id !== 'todos'),
@@ -101,12 +132,7 @@ function CadastrarProduto() {
     if (!arquivos.length) return
 
     try {
-      const novasImagens = await Promise.all(arquivos.map((arquivo) => new Promise((resolve, reject) => {
-        const leitor = new FileReader()
-        leitor.onload = () => resolve(leitor.result)
-        leitor.onerror = () => reject(new Error(`Não foi possível ler ${arquivo.name}.`))
-        leitor.readAsDataURL(arquivo)
-      })))
+      const novasImagens = await Promise.all(arquivos.map(prepararImagem))
       setImagens((atuais) => [...atuais, ...novasImagens])
       setNomesArquivos((atuais) => [...atuais, ...arquivos.map((arquivo) => arquivo.name)])
       e.target.value = ''
@@ -145,9 +171,12 @@ function CadastrarProduto() {
       setMensagemErro('Selecione pelo menos uma categoria.')
       return
     }
-    setCarregando(true)
-
     const payload = { nome, preco, descricao, categorias, imagem: imagens[0] || '', imagens, destaque }
+    if (new Blob([JSON.stringify(payload)]).size > LIMITE_ENVIO_PRODUTO) {
+      setMensagemErro('As imagens ainda ficaram muito grandes. Reduza a quantidade ou o tamanho das fotos e tente novamente.')
+      return
+    }
+    setCarregando(true)
 
     let url = API_PRODUTOS
     let method = 'POST'
