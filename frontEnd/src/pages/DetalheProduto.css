@@ -523,6 +523,11 @@
   transition: var(--transicao);
 }
 
+.link-login-compra {
+  box-sizing: border-box;
+  text-decoration: none;
+}
+
 .btn-comprar-agora {
   border: none;
   background: var(--dourado);
